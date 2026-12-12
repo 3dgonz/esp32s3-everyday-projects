@@ -1,0 +1,35 @@
+# ESP32-S3 everyday projects
+
+Five small home gadgets that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts. Each sketch shows its state on the board's LED and serves a phone page on your network.
+
+| Sketch | What it does | Write-up |
+|---|---|---|
+| [`washing_light`](washing_light/washing_light.ino) | Green / amber / red verdict on whether to hang the washing out, from the Open-Meteo forecast. Flashing blue means bring it in now. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-washing-line-weather-light/) |
+| [`bin_night`](bin_night/bin_night.ino) | Lights up the afternoon before collection in the colour of the bin that goes out, including fortnightly recycling. Press BOOT or tap the page to clear. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-bin-day-reminder-light/) |
+| [`outage_logger`](outage_logger/outage_logger.ino) | Checks the router and the internet every 20 seconds and logs every outage and power cut with start time and length. CSV export for your ISP. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-internet-outage-logger/) |
+| [`uv_light`](uv_light/uv_light.ino) | Shows the UV index in the standard colours, stays dark below UV 3, and lists today's sun-protection window. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-uv-index-sunscreen-light/) |
+| [`wake_pc`](wake_pc/wake_pc.ino) | Wake-on-LAN button for your home PCs from a phone page or the BOOT button, with an awake/asleep check. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-wake-on-lan-phone-button/) |
+
+Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
+
+## Hardware
+
+Tested on a YD-ESP32-23 style ESP32-S3 N16R8 board (16 MB flash, 8 MB PSRAM, RGB LED on GPIO48, BOOT button on GPIO0). Other ESP32-S3 boards work if you change `LED_PIN` / `BUTTON_PIN` at the top of the sketch.
+
+## Build
+
+- Arduino IDE 2 or `arduino-cli`, ESP32 Arduino core 3.3.x, ArduinoJson 7.
+- Board: **ESP32S3 Dev Module**, Flash Size 16MB, PSRAM OPI, Partition Scheme "16M Flash (3MB APP/9.9MB FATFS)".
+- Copy [`secrets.example.h`](secrets.example.h) into the sketch folder as `secrets.h` and fill in your Wi-Fi name and password.
+
+```bash
+arduino-cli compile --upload -p <your-port> \
+  --fqbn esp32:esp32:esp32s3:FlashSize=16M,PSRAM=opi,PartitionScheme=app3M_fat9M_16MB \
+  washing_light
+```
+
+Then open `http://<sketch-name>.local/` on your phone (for example `http://washing-light.local/`), or the IP address printed on the serial monitor at 115200 baud.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
