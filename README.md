@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Seven small home gadgets that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Eight small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -11,6 +11,7 @@ Seven small home gadgets that need nothing but an ESP32-S3 board with an onboard
 | [`wake_pc`](wake_pc/wake_pc.ino) | Wake-on-LAN button for your home PCs from a phone page or the BOOT button, with an awake/asleep check. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-wake-on-lan-phone-button/) |
 | [`csi_presence`](csi_presence/csi_presence.ino) | Wi-Fi motion sensor with no sensor: reads the router's Channel State Information (CSI) and lights red when someone moves nearby. Rolling-variance method after Gad et al. (2026). No phone page; results on the LED and the serial plotter. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-wifi-csi-presence-sensing/) |
 | [`fridge_list`](fridge_list/fridge_list.ino) | Shared shopping list for the fridge: add items from any phone, see them on an optional 0.96" SSD1306 OLED. LED amber while there's something to buy. Saved in flash. Needs the U8g2 library. Idea from the PaperMono Shopping List project. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-fridge-shopping-list-oled/) |
+| [`tiny_stories`](tiny_stories/tiny_stories.ino) | A 260K-parameter language model that writes children's stories on the board itself, no Wi-Fi or cloud. Runs Andrej Karpathy's stories260K checkpoint (trained on the TinyStories dataset of Eldan & Li, 2023) with code adapted from llama2.c. Needs the 8 MB PSRAM. Run `python3 make_model_h.py` in the sketch folder first to download the weights; no `secrets.h` needed. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-tinystories-language-model/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
 
@@ -34,4 +35,4 @@ Then open `http://<sketch-name>.local/` on your phone (for example `http://washi
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). `tiny_stories` includes code adapted from [llama2.c](https://github.com/karpathy/llama2.c) (Copyright (c) 2023 Andrej Karpathy, MIT); its model weights are downloaded from [karpathy/tinyllamas](https://huggingface.co/karpathy/tinyllamas) (MIT) and are not stored in this repository.

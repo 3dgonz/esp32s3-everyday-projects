@@ -1,3 +1,5 @@
 secrets.h
 build/
 backup/
+model_data.h
+*.bin
