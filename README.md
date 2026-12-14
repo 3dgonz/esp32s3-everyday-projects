@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Six small home gadgets that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts. Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Seven small home gadgets that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -10,6 +10,7 @@ Six small home gadgets that need nothing but an ESP32-S3 board with an onboard R
 | [`uv_light`](uv_light/uv_light.ino) | Shows the UV index in the standard colours, stays dark below UV 3, and lists today's sun-protection window. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-uv-index-sunscreen-light/) |
 | [`wake_pc`](wake_pc/wake_pc.ino) | Wake-on-LAN button for your home PCs from a phone page or the BOOT button, with an awake/asleep check. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-wake-on-lan-phone-button/) |
 | [`csi_presence`](csi_presence/csi_presence.ino) | Wi-Fi motion sensor with no sensor: reads the router's Channel State Information (CSI) and lights red when someone moves nearby. Rolling-variance method after Gad et al. (2026). No phone page; results on the LED and the serial plotter. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-wifi-csi-presence-sensing/) |
+| [`fridge_list`](fridge_list/fridge_list.ino) | Shared shopping list for the fridge: add items from any phone, see them on an optional 0.96" SSD1306 OLED. LED amber while there's something to buy. Saved in flash. Needs the U8g2 library. Idea from the PaperMono Shopping List project. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-fridge-shopping-list-oled/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
 
@@ -19,7 +20,7 @@ Tested on a YD-ESP32-23 style ESP32-S3 N16R8 board (16 MB flash, 8 MB PSRAM, RGB
 
 ## Build
 
-- Arduino IDE 2 or `arduino-cli`, ESP32 Arduino core 3.3.x, ArduinoJson 7.
+- Arduino IDE 2 or `arduino-cli`, ESP32 Arduino core 3.3.x, ArduinoJson 7 (U8g2 for `fridge_list`).
 - Board: **ESP32S3 Dev Module**, Flash Size 16MB, PSRAM OPI, Partition Scheme "16M Flash (3MB APP/9.9MB FATFS)".
 - Copy [`secrets.example.h`](secrets.example.h) into the sketch folder as `secrets.h` and fill in your Wi-Fi name and password.
 
