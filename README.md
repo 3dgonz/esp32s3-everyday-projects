@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Five small home gadgets that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts. Each sketch shows its state on the board's LED and serves a phone page on your network.
+Six small home gadgets that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts. Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -9,6 +9,7 @@ Five small home gadgets that need nothing but an ESP32-S3 board with an onboard 
 | [`outage_logger`](outage_logger/outage_logger.ino) | Checks the router and the internet every 20 seconds and logs every outage and power cut with start time and length. CSV export for your ISP. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-internet-outage-logger/) |
 | [`uv_light`](uv_light/uv_light.ino) | Shows the UV index in the standard colours, stays dark below UV 3, and lists today's sun-protection window. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-uv-index-sunscreen-light/) |
 | [`wake_pc`](wake_pc/wake_pc.ino) | Wake-on-LAN button for your home PCs from a phone page or the BOOT button, with an awake/asleep check. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-wake-on-lan-phone-button/) |
+| [`csi_presence`](csi_presence/csi_presence.ino) | Wi-Fi motion sensor with no sensor: reads the router's Channel State Information (CSI) and lights red when someone moves nearby. Rolling-variance method after Gad et al. (2026). No phone page; results on the LED and the serial plotter. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-wifi-csi-presence-sensing/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
 
