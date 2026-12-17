@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Nine small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Ten small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -13,6 +13,7 @@ Nine small projects that need nothing but an ESP32-S3 board with an onboard RGB 
 | [`fridge_list`](fridge_list/fridge_list.ino) | Shared shopping list for the fridge: add items from any phone, see them on an optional 0.96" SSD1306 OLED. LED amber while there's something to buy. Saved in flash. Needs the U8g2 library. Idea from the PaperMono Shopping List project. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-fridge-shopping-list-oled/) |
 | [`tiny_stories`](tiny_stories/tiny_stories.ino) | A 260K-parameter language model that writes children's stories on the board itself, no Wi-Fi or cloud. Runs Andrej Karpathy's stories260K checkpoint (trained on the TinyStories dataset of Eldan & Li, 2023) with code adapted from llama2.c. Needs the 8 MB PSRAM. Run `python3 make_model_h.py` in the sketch folder first to download the weights; no `secrets.h` needed. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-tinystories-language-model/) |
 | [`simd_pixels`](simd_pixels/simd_pixels.ino) | First steps with the ESP32-S3's 128-bit SIMD (PIE) instructions: threshold, brighten and frame-difference loops in assembly that handle 16 pixels at a time, with a self-test against plain C and a benchmark. No Wi-Fi, no `secrets.h`, no camera. Idea and the unsigned-compare trick from shraiwi's [SIMD FAST corner detector](https://shraiwi.com/blog/simd-fast-esp32s3/). | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-simd-assembly-fast-image-processing/) |
+| [`train_on_board`](train_on_board/train_on_board.ino) | Trains a 20,595-weight image classifier on the board itself: backpropagation and Adam in plain C++, 81 photos stored in flash, about 111 s per 20-epoch run on our board. Weights are saved to the FAT partition. Reproduces the training part of J. Ellis, *On-Device Vision Training, Deployment, and Inference on a Thumb-Sized Microcontroller* (arXiv:2604.23012). Needs the 8 MB PSRAM. No Wi-Fi, no `secrets.h`, no camera. `host/` builds the same network on a desktop to check the numbers. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-on-device-cnn-training/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
 
@@ -36,4 +37,4 @@ Then open `http://<sketch-name>.local/` on your phone (for example `http://washi
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE). `tiny_stories` includes code adapted from [llama2.c](https://github.com/karpathy/llama2.c) (Copyright (c) 2023 Andrej Karpathy, MIT); its model weights are downloaded from [karpathy/tinyllamas](https://huggingface.co/karpathy/tinyllamas) (MIT) and are not stored in this repository.
+MIT. See [LICENSE](LICENSE). `tiny_stories` includes code adapted from [llama2.c](https://github.com/karpathy/llama2.c) (Copyright (c) 2023 Andrej Karpathy, MIT); its model weights are downloaded from [karpathy/tinyllamas](https://huggingface.co/karpathy/tinyllamas) (MIT) and are not stored in this repository. `train_on_board/dataset.h` holds 90 photos from "Dataset B" of [webmcu-ai/on-device-vision-ai](https://github.com/webmcu-ai/on-device-vision-ai) (Copyright (c) 2026 Jeremy Ellis, MIT), shrunk to 64 x 64; the network code is our own rewrite of the method in that paper.
