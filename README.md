@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Eight small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Nine small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -12,6 +12,7 @@ Eight small projects that need nothing but an ESP32-S3 board with an onboard RGB
 | [`csi_presence`](csi_presence/csi_presence.ino) | Wi-Fi motion sensor with no sensor: reads the router's Channel State Information (CSI) and lights red when someone moves nearby. Rolling-variance method after Gad et al. (2026). No phone page; results on the LED and the serial plotter. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-wifi-csi-presence-sensing/) |
 | [`fridge_list`](fridge_list/fridge_list.ino) | Shared shopping list for the fridge: add items from any phone, see them on an optional 0.96" SSD1306 OLED. LED amber while there's something to buy. Saved in flash. Needs the U8g2 library. Idea from the PaperMono Shopping List project. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-fridge-shopping-list-oled/) |
 | [`tiny_stories`](tiny_stories/tiny_stories.ino) | A 260K-parameter language model that writes children's stories on the board itself, no Wi-Fi or cloud. Runs Andrej Karpathy's stories260K checkpoint (trained on the TinyStories dataset of Eldan & Li, 2023) with code adapted from llama2.c. Needs the 8 MB PSRAM. Run `python3 make_model_h.py` in the sketch folder first to download the weights; no `secrets.h` needed. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-tinystories-language-model/) |
+| [`simd_pixels`](simd_pixels/simd_pixels.ino) | First steps with the ESP32-S3's 128-bit SIMD (PIE) instructions: threshold, brighten and frame-difference loops in assembly that handle 16 pixels at a time, with a self-test against plain C and a benchmark. No Wi-Fi, no `secrets.h`, no camera. Idea and the unsigned-compare trick from shraiwi's [SIMD FAST corner detector](https://shraiwi.com/blog/simd-fast-esp32s3/). | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-simd-assembly-fast-image-processing/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
 
