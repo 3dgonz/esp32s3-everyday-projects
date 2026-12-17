@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Ten small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Eleven small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -14,8 +14,9 @@ Ten small projects that need nothing but an ESP32-S3 board with an onboard RGB L
 | [`tiny_stories`](tiny_stories/tiny_stories.ino) | A 260K-parameter language model that writes children's stories on the board itself, no Wi-Fi or cloud. Runs Andrej Karpathy's stories260K checkpoint (trained on the TinyStories dataset of Eldan & Li, 2023) with code adapted from llama2.c. Needs the 8 MB PSRAM. Run `python3 make_model_h.py` in the sketch folder first to download the weights; no `secrets.h` needed. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-tinystories-language-model/) |
 | [`simd_pixels`](simd_pixels/simd_pixels.ino) | First steps with the ESP32-S3's 128-bit SIMD (PIE) instructions: threshold, brighten and frame-difference loops in assembly that handle 16 pixels at a time, with a self-test against plain C and a benchmark. No Wi-Fi, no `secrets.h`, no camera. Idea and the unsigned-compare trick from shraiwi's [SIMD FAST corner detector](https://shraiwi.com/blog/simd-fast-esp32s3/). | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-simd-assembly-fast-image-processing/) |
 | [`train_on_board`](train_on_board/train_on_board.ino) | Trains a 20,595-weight image classifier on the board itself: backpropagation and Adam in plain C++, 81 photos stored in flash, about 111 s per 20-epoch run on our board. Weights are saved to the FAT partition. Reproduces the training part of J. Ellis, *On-Device Vision Training, Deployment, and Inference on a Thumb-Sized Microcontroller* (arXiv:2604.23012). Needs the 8 MB PSRAM. No Wi-Fi, no `secrets.h`, no camera. `host/` builds the same network on a desktop to check the numbers. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-on-device-cnn-training/) |
+| [`night_sky`](night_sky/night_sky.ino) | Tonight's sky on the LED: green when the forecast has 3 clear hours in a row inside astronomical darkness, warm white when a bright Moon is up, pulsing pink when NOAA's OVATION aurora forecast is high towards the pole and the sky is clear. Cloud from Open-Meteo; Sun and Moon worked out on the board. The go rule follows the defaults of the [Nightwatch](https://github.com/rsutcliffe/nightwatch) app. **Compiled for the board but not yet run on one**; `host/` checks the maths and the forecast reader on a desktop against PyEphem. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-stargazing-aurora-alert-light/) |
 
-Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
+Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board (`night_sky` is the exception so far: compiled and desktop-tested only).
 
 ## Hardware
 
