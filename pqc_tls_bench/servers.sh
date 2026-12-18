@@ -8,11 +8,16 @@
 set -e
 O="${OPENSSL:-openssl}"
 DIR="$(cd "$(dirname "$0")" && pwd)/server"
-GROUPS="secp256r1:x25519:MLKEM512:MLKEM768:MLKEM1024:X25519MLKEM768"
+KEX_GROUPS="secp256r1:x25519:MLKEM512:MLKEM768:MLKEM1024:X25519MLKEM768"
 mkdir -p "$DIR" && cd "$DIR"
 
 pkill -f "s_server -accept 443[1-6]" 2>/dev/null || true
 [ "$1" = "stop" ] && exit 0
+
+if ! "$O" list -kem-algorithms 2>/dev/null | grep -q ML-KEM; then
+  echo "$O has no ML-KEM (needs OpenSSL 3.5 or newer). Set OPENSSL=/path/to/openssl." >&2
+  exit 1
+fi
 
 gen() { # name, then -newkey arguments
   n="$1"; shift
@@ -29,7 +34,7 @@ gen mldsa87 ML-DSA-87
 port=4431
 for n in rsa ecdsa ed25519 mldsa44 mldsa65 mldsa87; do
   nohup "$O" s_server -accept $port -tls1_3 -cert $n.crt -key $n.key \
-    -groups "$GROUPS" -brief > $n.log 2>&1 < /dev/null &
+    -groups "$KEX_GROUPS" -brief > $n.log 2>&1 < /dev/null &
   echo "port $port: $n"
   port=$((port + 1))
 done
