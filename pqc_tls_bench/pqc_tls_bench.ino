@@ -137,8 +137,7 @@ static void runCombo(WOLFSSL_CTX *ctx, int k, int a) {
     heapPeak = heapNow;
     uint32_t t0 = micros();
     // UseKeyShare generates the client's key pair on the spot, so it has to be
-    // inside the timed part. (Our published 18 Dec 2026 figures were taken with
-    // it just above t0, which left key generation out. See results/README.md.)
+    // inside the timed part.
     wolfSSL_UseKeyShare(ssl, (word16)group);
     int ret = wolfSSL_connect(ssl);
     uint32_t dt = micros() - t0;

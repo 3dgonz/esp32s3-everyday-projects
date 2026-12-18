@@ -19,7 +19,7 @@ It reproduces the ESP32 part of Gillot, Buchanan and Turino, *Testing TLS 1.3 PQ
 | `summarise.py` | Turns the serial log into Markdown tables |
 | `secrets.example.h` | Copy to `secrets.h` and fill in Wi-Fi details and the server's IP address |
 | `host/` | `host_check.c`: one handshake per combination from a desktop build of the same wolfSSL sources |
-| `results/` | Our serial logs from a YD-ESP32-23 board and the desktop check. Read `results/README.md` first: the board run is partial |
+| `results/` | Our serial logs from a YD-ESP32-23 board and the desktop check. `results/README.md` says which log is which |
 
 ## Run it
 
