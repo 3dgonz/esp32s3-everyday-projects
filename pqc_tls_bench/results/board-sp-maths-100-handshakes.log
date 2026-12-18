@@ -1,0 +1,11 @@
+INFO,wolfSSL 5.8.4,maths=SP,cpu=240MHz,iterations=100,free_heap=235592
+PRIM,ECDHE-P256 keygen+agree,median_ms=149.99,min_ms=149.78,max_ms=150.54
+PRIM,X25519 keygen+agree,median_ms=506.08,min_ms=505.69,max_ms=506.72
+PRIM,ML-KEM-512 keygen+decaps,median_ms=5.86,min_ms=5.81,max_ms=6.50
+PRIM,ML-KEM-768 keygen+decaps,median_ms=9.10,min_ms=9.05,max_ms=10.16
+PRIM,ML-KEM-1024 keygen+decaps,median_ms=13.82,min_ms=13.72,max_ms=14.51
+TLS,ECDHE-P256,RSA-2048,SECP256R1,n=100,median_ms=126.7,mean_ms=127.0,min_ms=123.0,p95_ms=133.5,max_ms=135.9,peak_heap=7283,tx=291,rx=1317
+TLS,X25519,RSA-2048,X25519,n=100,median_ms=303.5,mean_ms=304.2,min_ms=300.6,p95_ms=309.3,max_ms=335.1,peak_heap=7839,tx=258,rx=1302
+TLS,ML-KEM-512,RSA-2048,ML_KEM_512,n=100,median_ms=59.1,mean_ms=59.4,min_ms=56.2,p95_ms=64.4,max_ms=68.0,peak_heap=14616,tx=1026,rx=2038
+TLS,ML-KEM-768,RSA-2048,ML_KEM_768,n=100,median_ms=61.7,mean_ms=62.5,min_ms=58.9,p95_ms=70.3,max_ms=76.9,peak_heap=19672,tx=1410,rx=2358
+TLS,ML-KEM-1024,RSA-2048,ML_KEM_1024,n=100,median_ms=66.3,mean_ms=67.2,min_ms=64.1,p95_ms=73.9,max_ms=76.9,peak_heap=26232,tx=1794,rx=2838

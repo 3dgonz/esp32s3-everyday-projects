@@ -3,3 +3,4 @@ build/
 backup/
 model_data.h
 *.bin
+pqc_tls_bench/server/
