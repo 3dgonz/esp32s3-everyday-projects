@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Fourteen small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Fifteen small projects that need nothing but an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. No soldering, no extra parts (the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -18,8 +18,9 @@ Fourteen small projects that need nothing but an ESP32-S3 board with an onboard 
 | [`pqc_tls_bench`](pqc_tls_bench/pqc_tls_bench.ino) | Times post-quantum TLS 1.3 handshakes (ML-KEM, the X25519MLKEM768 hybrid, ML-DSA certificates) against classical ones with wolfSSL and an OpenSSL test server on your own network, with heap and bytes-on-the-wire figures. After Gillot, Buchanan and Turino (QSIoT 2026). Needs the wolfssl library. Full 36-combination results from our board are in the folder. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-post-quantum-tls-ml-kem/) |
 | [`dns_adblock`](dns_adblock/dns_adblock.ino) | DNS ad blocker for your Wi-Fi, a small Pi-hole style sinkhole: about 92,000 ad and tracker names from the StevenBlack hosts list, downloaded by the board itself and held in PSRAM as sorted 64-bit hashes. Blocked names get `0.0.0.0`, the rest go to a public resolver. Page with stats, pause and an "is it blocked?" box. Needs the 8 MB PSRAM. Idea from [esp32-c3-adblock](https://github.com/M-Abozaid/esp32-c3-adblock). `host/` has the desktop checks. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-dns-ad-blocker-pi-hole-alternative/) |
 | [`talking_board`](talking_board/talking_board.ino) | Neural text-to-speech on the board, no cloud: runs the 26,435-weight `en-hfc-26k` voice from [sanoTTS](https://github.com/Ampixa/sanoTTS) and returns 24 kHz speech as a WAV over Wi-Fi, or plays it through an optional MAX98357A I2S amplifier. Built-in phrases on a phone page; `host/say.py` sends any text (the text-to-phoneme step runs on the computer). Needs the SanoTTS Arduino library and the 8 MB PSRAM. After A. Thapa, *sanoTTS* (arXiv:2608.21378). `host/check.py` compares the board's audio with the desktop reference. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-offline-text-to-speech-sanotts/) |
+| [`plane_light`](plane_light/plane_light.ino) | Amber when a plane is about to pass over your house (up to 90 s ahead), green when it's there. Reads live ADS-B positions from [adsb.fi](https://adsb.fi/) (personal, non-commercial use) and works out on the board whether each plane will climb past 30 degrees above your horizon. Phone page with a small map. **Compiled for the board but not yet run on one**; `host/` checks the geometry and replays recorded traffic on a desktop. Idea from [ESP32 Plane Radar](https://github.com/MatixYo/ESP32-Plane-Radar). | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-plane-overhead-alert-light/) |
 
-Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch on a real board.
+Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch.
 
 ## Hardware
 
