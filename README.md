@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Sixteen small projects for an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. Almost all need no extra parts (the quake light needs a small accelerometer, and the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Seventeen small projects for an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. Almost all need no extra parts (the quake light needs a small accelerometer, and the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -20,6 +20,7 @@ Sixteen small projects for an ESP32-S3 board with an onboard RGB LED, a USB-C ca
 | [`talking_board`](talking_board/talking_board.ino) | Neural text-to-speech on the board, no cloud: runs the 26,435-weight `en-hfc-26k` voice from [sanoTTS](https://github.com/Ampixa/sanoTTS) and returns 24 kHz speech as a WAV over Wi-Fi, or plays it through an optional MAX98357A I2S amplifier. Built-in phrases on a phone page; `host/say.py` sends any text (the text-to-phoneme step runs on the computer). Needs the SanoTTS Arduino library and the 8 MB PSRAM. After A. Thapa, *sanoTTS* (arXiv:2608.21378). `host/check.py` compares the board's audio with the desktop reference. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-offline-text-to-speech-sanotts/) |
 | [`plane_light`](plane_light/plane_light.ino) | Amber when a plane is about to pass over your house (up to 90 s ahead), green when it's there. Reads live ADS-B positions from [adsb.fi](https://adsb.fi/) (personal, non-commercial use) and works out on the board whether each plane will climb past 30 degrees above your horizon. Phone page with a small map. **Compiled for the board but not yet run on one**; `host/` checks the geometry and replays recorded traffic on a desktop. Idea from [ESP32 Plane Radar](https://github.com/MatixYo/ESP32-Plane-Radar). | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-plane-overhead-alert-light/) |
 | [`quake_light`](quake_light/quake_light.ino) | Tells an earthquake from a bump in the house with an LSM6DSOX or MPU-6050 accelerometer, and estimates the shaking (MMI) at your place. Not an early warning. Has a real GeoNet recording built in to test with. Method from Won et al., *BLESeis* (Sensors 2020), with the settings reworked against 1,360 New Zealand quake recordings and 372 hours of real background. **Compiled for the board but not yet run on one**; `host/` has the desktop tests. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-earthquake-detector-accelerometer/) |
+| [`board_check`](board_check/board_check.ino) | First sketch for a new board: checks flash and PSRAM size, joins Wi-Fi, gets the time, serves a page and counts BOOT presses in flash. Also the example for testing without a board, below. **Run in an emulator, not yet on a board.** | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-emulator-test-code-without-board/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch.
 
@@ -40,6 +41,10 @@ arduino-cli compile --upload -p <your-port> \
 ```
 
 Then open `http://<sketch-name>.local/` on your phone (for example `http://washing-light.local/`), or the IP address printed on the serial monitor at 115200 baud.
+
+## Test without a board
+
+[`emulator/sim.py`](emulator/) builds a sketch, boots it on an emulated ESP32-S3 with [esp32sim](https://github.com/mikroverk/esp32sim), presses buttons, loads its web page and checks the output.
 
 ## Licence
 
