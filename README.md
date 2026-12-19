@@ -1,6 +1,6 @@
 # ESP32-S3 everyday projects
 
-Seventeen small projects for an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. Almost all need no extra parts (the quake light needs a small accelerometer, and the shopping list can add a cheap OLED). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
+Eighteen small projects for an ESP32-S3 board with an onboard RGB LED, a USB-C cable and Wi-Fi. Almost all need no extra parts (the quake light needs a small accelerometer; the shopping list can add a cheap OLED, and the solar light a mini solar panel). Each sketch shows its state on the board's LED; most also serve a phone page on your network.
 
 | Sketch | What it does | Write-up |
 |---|---|---|
@@ -21,6 +21,7 @@ Seventeen small projects for an ESP32-S3 board with an onboard RGB LED, a USB-C 
 | [`plane_light`](plane_light/plane_light.ino) | Amber when a plane is about to pass over your house (up to 90 s ahead), green when it's there. Reads live ADS-B positions from [adsb.fi](https://adsb.fi/) (personal, non-commercial use) and works out on the board whether each plane will climb past 30 degrees above your horizon. Phone page with a small map. **Compiled for the board but not yet run on one**; `host/` checks the geometry and replays recorded traffic on a desktop. Idea from [ESP32 Plane Radar](https://github.com/MatixYo/ESP32-Plane-Radar). | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-plane-overhead-alert-light/) |
 | [`quake_light`](quake_light/quake_light.ino) | Tells an earthquake from a bump in the house with an LSM6DSOX or MPU-6050 accelerometer, and estimates the shaking (MMI) at your place. Not an early warning. Has a real GeoNet recording built in to test with. Method from Won et al., *BLESeis* (Sensors 2020), with the settings reworked against 1,360 New Zealand quake recordings and 372 hours of real background. **Compiled for the board but not yet run on one**; `host/` has the desktop tests. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-earthquake-detector-accelerometer/) |
 | [`board_check`](board_check/board_check.ino) | First sketch for a new board: checks flash and PSRAM size, joins Wi-Fi, gets the time, serves a page and counts BOOT presses in flash. Also the example for testing without a board, below. **Run in an emulator, not yet on a board.** | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-emulator-test-code-without-board/) |
+| [`solar_light`](solar_light/solar_light.ino) | When to run the dishwasher on your own solar: green for start now, amber for better sun later today, blue for much sunnier tomorrow. Forecast for your roof's tilt and direction from Open-Meteo; an optional mini solar panel teaches it when your roof is shaded. After Lara Pinal, Das and Schlüter (arXiv:2608.14698), but with a weather forecast in place of their network, for the reasons in the write-up. **Run in an emulator, not yet on a board**; `host/` replays a year of NZ forecasts. | [3dgo.co.nz](https://3dgo.co.nz/blog/esp32-s3-solar-power-dishwasher-light/) |
 
 Each write-up explains the settings to change (location, bin days, PC MAC addresses) and how we tested the sketch.
 

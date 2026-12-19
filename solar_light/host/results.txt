@@ -1,0 +1,31 @@
+columns: days, % blue mornings; then for each way of choosing: % of the best possible sun, % of days under half
+== roof: flat, shade: none
+auckland 248 14.5 noon 82.6 8.1 best-timer@12 82.6 8.1 untaught 85.3 4.8 first-green 84.9 4.8 planned 86.7 4.8 mae 74.3 76.9 4164 green-hours 3.2
+tauranga 210 14.8 noon 83.0 11.4 best-timer@11 83.2 10.0 untaught 87.8 1.4 first-green 87.0 1.9 planned 89.8 3.3 mae 72.5 73.9 4061 green-hours 3.4
+wellington 165 17.0 noon 81.2 13.9 best-timer@12 81.2 13.9 untaught 82.9 9.1 first-green 82.4 8.5 planned 85.3 7.3 mae 77.6 80.4 3928 green-hours 3.3
+christchurch 204 20.6 noon 79.6 16.7 best-timer@12 79.6 16.7 untaught 86.5 5.4 first-green 86.4 5.4 planned 88.4 4.9 mae 65.8 68.0 4022 green-hours 3.3
+dunedin 201 27.9 noon 75.8 17.9 best-timer@12 75.8 17.9 untaught 82.3 10.0 first-green 81.9 10.0 planned 84.0 10.9 mae 74.0 74.8 4021 green-hours 3.3
+== roof: north, shade: none
+auckland 248 15.3 noon 80.8 13.3 best-timer@12 80.8 13.3 untaught 84.2 4.8 first-green 83.8 5.6 planned 85.4 5.6 mae 89.4 91.9 4164 green-hours 3.2
+tauranga 210 15.7 noon 81.2 14.8 best-timer@11 81.4 11.9 untaught 86.9 3.3 first-green 86.2 2.9 planned 88.9 3.8 mae 85.1 87.6 4061 green-hours 3.4
+wellington 165 20.0 noon 79.4 18.2 best-timer@12 79.4 18.2 untaught 82.1 10.9 first-green 81.9 10.9 planned 84.7 8.5 mae 93.7 97.3 3928 green-hours 3.2
+christchurch 204 21.1 noon 77.6 20.6 best-timer@12 77.6 20.6 untaught 85.6 7.4 first-green 85.5 7.4 planned 87.2 5.9 mae 80.7 82.5 4022 green-hours 3.2
+dunedin 201 31.8 noon 73.0 22.9 best-timer@12 73.0 22.9 untaught 81.8 10.9 first-green 81.0 11.9 planned 82.4 11.9 mae 91.3 92.2 4021 green-hours 3.3
+== roof: west, shade: none
+auckland 248 16.9 noon 79.5 9.7 best-timer@13 80.1 11.7 untaught 85.5 3.6 first-green 83.8 4.4 planned 85.1 6.9 mae 73.1 74.8 4164 green-hours 3.1
+tauranga 210 16.2 noon 80.2 11.9 best-timer@13 81.5 13.8 untaught 87.1 3.3 first-green 86.3 3.3 planned 87.9 5.2 mae 73.0 72.9 4061 green-hours 3.2
+wellington 165 13.9 noon 76.2 15.2 best-timer@13 80.2 16.4 untaught 83.7 7.9 first-green 82.6 7.9 planned 85.7 6.1 mae 78.0 79.6 3928 green-hours 3.0
+christchurch 204 21.6 noon 74.1 19.6 best-timer@13 78.2 21.1 untaught 87.8 3.4 first-green 86.7 3.9 planned 89.3 4.9 mae 67.2 67.0 4022 green-hours 3.0
+dunedin 201 29.9 noon 71.3 19.9 best-timer@13 73.9 22.4 untaught 83.2 7.5 first-green 82.3 8.5 planned 84.3 6.5 mae 74.0 73.0 4021 green-hours 3.1
+== roof: north, shade: morning
+auckland 248 21.8 noon 63.3 25.0 best-timer@13 79.6 13.7 untaught 37.3 73.8 first-green 88.8 6.0 planned 88.0 6.9 mae 197.4 59.9 4164 green-hours 2.1
+tauranga 210 21.4 noon 63.8 24.3 best-timer@13 81.3 12.9 untaught 34.9 79.5 first-green 92.0 2.4 planned 91.0 2.9 mae 201.5 56.8 4061 green-hours 2.2
+wellington 165 21.8 noon 57.9 32.1 best-timer@13 80.5 16.4 untaught 40.1 74.5 first-green 89.2 6.7 planned 88.7 6.7 mae 193.2 63.4 3928 green-hours 2.1
+christchurch 204 23.0 noon 57.7 33.8 best-timer@13 77.5 21.1 untaught 49.0 60.8 first-green 90.2 5.9 planned 90.0 4.9 mae 174.4 53.1 4022 green-hours 2.2
+dunedin 201 32.8 noon 54.6 42.8 best-timer@13 74.9 22.9 untaught 45.5 59.7 first-green 87.3 7.0 planned 86.7 7.0 mae 166.4 62.7 4021 green-hours 2.4
+== roof: north, shade: afternoon
+auckland 248 15.7 noon 81.3 13.3 best-timer@12 81.3 13.3 untaught 84.7 5.2 first-green 84.3 5.2 planned 86.3 5.2 mae 152.6 71.3 4164 green-hours 2.2
+tauranga 210 15.2 noon 81.5 14.8 best-timer@11 81.6 11.9 untaught 87.0 3.3 first-green 86.1 3.3 planned 89.1 4.3 mae 149.8 68.3 4061 green-hours 2.4
+wellington 165 20.0 noon 80.4 16.4 best-timer@12 80.4 16.4 untaught 82.4 10.3 first-green 82.9 8.5 planned 86.4 7.3 mae 164.6 75.3 3928 green-hours 2.1
+christchurch 204 22.1 noon 78.0 19.6 best-timer@12 78.0 19.6 untaught 84.5 8.3 first-green 85.2 7.4 planned 87.2 7.4 mae 150.7 63.8 4022 green-hours 2.1
+dunedin 201 31.8 noon 74.6 20.4 best-timer@12 74.6 20.4 untaught 81.6 11.4 first-green 82.0 10.9 planned 84.1 10.9 mae 145.7 68.7 4021 green-hours 2.2
