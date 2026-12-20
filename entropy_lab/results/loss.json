@@ -1,0 +1,14 @@
+{
+ "sample_during": {
+  "windows": 60,
+  "packets": 3616,
+  "expected": 3840,
+  "complete": 24
+ },
+ "sample_after": {
+  "windows": 60,
+  "packets": 3774,
+  "expected": 3840,
+  "complete": 27
+ }
+}
