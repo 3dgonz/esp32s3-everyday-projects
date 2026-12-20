@@ -4,3 +4,5 @@ backup/
 model_data.h
 *.bin
 pqc_tls_bench/server/
+tide_light/host/data/
+tide_light/host/check
