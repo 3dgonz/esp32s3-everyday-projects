@@ -1,0 +1,62 @@
+diff --git a/esp32/components/tinyasr/CMakeLists.txt b/esp32/components/tinyasr/CMakeLists.txt
+index 1ed44c4..33b926f 100644
+--- a/esp32/components/tinyasr/CMakeLists.txt
++++ b/esp32/components/tinyasr/CMakeLists.txt
+@@ -1,7 +1,7 @@
+ idf_component_register(SRCS "tinyasr.c" "kernels.c" "tinyasr_lm.c" "tasr_nemo.c" "tasr_seg.c"
+                        INCLUDE_DIRS "include" "."
+                        PRIV_INCLUDE_DIRS ".")
+-target_compile_options(${COMPONENT_LIB} PRIVATE -O2 -ffp-contract=off -Wno-unused-function)
++target_compile_options(${COMPONENT_LIB} PRIVATE -O2 -ffp-contract=off -Wno-unused-function -Wno-empty-body)
+ 
+ if(DEFINED ENV{TASR_DEBUG_SUMS})
+     target_compile_definitions(${COMPONENT_LIB} PRIVATE TASR_DEBUG_SUMS)
+diff --git a/esp32/firmware/partitions_nemo4.csv b/esp32/firmware/partitions_nemo4.csv
+index 0c6aabc..50c3483 100644
+--- a/esp32/firmware/partitions_nemo4.csv
++++ b/esp32/firmware/partitions_nemo4.csv
+@@ -2,6 +2,6 @@
+ nvs,      data, nvs,     0x9000,   0x6000
+ phy_init, data, phy,     0xf000,   0x1000
+ factory,  app,  factory, 0x10000,  0x600000
+-model,    data, 0x40,    0x610000, 0x850000
+-lm,       data, 0x42,    0xE60000, 0x150000
+-audio,    data, 0x41,    0xFB0000, 0x50000
++model,    data, 0x40,    0x610000, 0x7A0000
++lm,       data, 0x42,    0xDB0000, 0x150000
++audio,    data, 0x41,    0xF00000, 0x100000
+diff --git a/esp32/tools/board_bench.py b/esp32/tools/board_bench.py
+index 4544f5e..fdc3c6d 100644
+--- a/esp32/tools/board_bench.py
++++ b/esp32/tools/board_bench.py
+@@ -154,7 +154,7 @@ def main():
+                 if r.returncode == 0:
+                     break
+                 print(f"flash failed (attempt {attempt + 1}), retrying at a lower baud rate", flush=True)
+-                env = dict(env, TASR_BAUD="460800")
++                env = dict(env)
+                 time.sleep(3)
+             else:
+                 raise RuntimeError("flashing failed three times")
+@@ -169,7 +169,7 @@ def main():
+                            + ["--refs"] + [c["ref"] for c in b] + (["--lm", a.lm] if a.lm else []), check=True,
+                            stdout=subprocess.DEVNULL)
+             for attempt in range(4):   # the UART-bridge link sometimes drops: retry, slower
+-                r = subprocess.run(["esptool.py", "--chip", "esp32s3", "-p", a.port, "-b", "921600" if attempt < 2 else "460800", "write_flash",
++                r = subprocess.run(["esptool.py", "--chip", "esp32s3", "-p", a.port, "-b", os.environ.get("TASR_BAUD", "230400"), "write_flash",
+                                     hex(audio_off), os.path.join(out, "audio.bin")], stdout=subprocess.DEVNULL)
+                 if r.returncode == 0:
+                     break
+diff --git a/esp32/tools/mkimages.py b/esp32/tools/mkimages.py
+index 3057c9a..90340c7 100644
+--- a/esp32/tools/mkimages.py
++++ b/esp32/tools/mkimages.py
+@@ -14,7 +14,7 @@ LAYOUTS = {
+     "tinyasr16": dict(MODEL=(0x190000, 0x780000), LM=(0x910000, 0x180000), AUDIO=(0xA90000, 0x570000), FLASH="16MB"),
+     "nemo16bench": dict(MODEL=(0x90000, 0xE10000), LM=None, AUDIO=(0xEA0000, 0x160000), FLASH="16MB"),
+     "nemo16lm": dict(MODEL=(0x90000, 0xD60000), LM=(0xDF0000, 0x150000), AUDIO=(0xF40000, 0xC0000), FLASH="16MB"),
+-    "nemo4_16": dict(MODEL=(0x610000, 0x850000), LM=(0xE60000, 0x150000), AUDIO=(0xFB0000, 0x50000), FLASH="16MB"),
++    "nemo4_16": dict(MODEL=(0x610000, 0x7A0000), LM=(0xDB0000, 0x150000), AUDIO=(0xF00000, 0x100000), FLASH="16MB"),
+     "rnnt16": dict(MODEL=(0x70000, 0xEE0000), LM=None, AUDIO=(0xF50000, 0xB0000), FLASH="16MB"),
+     "nemo32": dict(MODEL=(0x90000, 0xE10000), LM=(0xEA0000, 0x160000), AUDIO=(0x1000000, 0x800000), FLASH="32MB"),
+ }
