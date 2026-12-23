@@ -1,0 +1,15 @@
+  labels {'fridge': 211, 'microwave': 125, 'other': 403}
+  house 1 fridge: 255 on-periods in its own meter, 200 found as fridge events by the detector and pairing
+  house 1 microwave: 147 on-periods in its own meter, 83 found as microwave events by the detector and pairing
+  labels {'fridge': 255, 'microwave': 52, 'other': 672}
+  house 2 fridge: 297 on-periods in its own meter, 220 found as fridge events by the detector and pairing
+  house 2 microwave: 54 on-periods in its own meter, 39 found as microwave events by the detector and pairing
+  labels {'fridge': 0, 'microwave': 0, 'other': 630}
+  labels {'fridge': 24, 'microwave': 1, 'other': 66}
+  house 5 fridge: 32 on-periods in its own meter, 18 found as fridge events by the detector and pairing
+  house 5 microwave: 1 on-periods in its own meter, 1 found as microwave events by the detector and pairing
+  labels {'fridge': 225, 'microwave': 0, 'other': 270}
+  house 6 fridge: 261 on-periods in its own meter, 190 found as fridge events by the detector and pairing
+  labels {'fridge': 341, 'microwave': 55, 'other': 553}
+  house 3 fridge: 412 on-periods in its own meter, 300 found as fridge events by the detector and pairing
+  house 3 microwave: 66 on-periods in its own meter, 29 found as microwave events by the detector and pairing

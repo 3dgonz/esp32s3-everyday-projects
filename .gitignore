@@ -6,3 +6,7 @@ model_data.h
 pqc_tls_bench/server/
 tide_light/host/data/
 tide_light/host/check
+appliance_spotter/host/data/
+appliance_spotter/host/events
+appliance_spotter/host/events_tm
+appliance_spotter/replay_data.h

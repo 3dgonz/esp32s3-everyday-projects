@@ -1,0 +1,14 @@
+REPLAY start 242044 samples
+REPLAY done samples 242044 edges 2188 pairs 950 dropped 1 events 949
+TIME push avg 11.75 us max 54176 us (includes pairing + features)
+TIME tm2 avg 1168.1 us max 1235 us over 949 events
+TIME tm3 avg 1673.7 us max 1757 us over 949 events
+TIME wall 7650 ms (with printing)
+BENCH TM2 flash booleanise 46.2 us, clauses 207.7 us
+BENCH TM3 flash booleanise 46.2 us, clauses 1220.3 us
+BENCH TM2 RAM booleanise 46.1 us, clauses 207.4 us
+BENCH TM3 RAM booleanise 46.2 us, clauses 667.6 us
+
+appliance_spotter: TM2 fridge/microwave, TM3 fridge/microwave/other, 286 clauses per class
+model bytes: TM2 27456 masks + 42840 cuts, TM3 41184 masks + 42840 cuts; replay 484088 bytes
+state 38032 bytes, live samples 0, free heap 267576

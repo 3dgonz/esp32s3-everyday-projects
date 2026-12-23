@@ -1,0 +1,36 @@
+
+TM2 - fridge vs microwave, trained on houses 1,2,4,5,6, tested on house 3 (paper set-up)
+class          n precision  recall    F1
+fridge       341      0.97    0.94  0.96
+microwave     55      0.70    0.80  0.75
+accuracy 0.924 on 396 events
+confusion (rows = truth, cols = predicted): ['fridge', 'microwave']
+[[322  19]
+ [ 11  44]]
+
+TM3x - fridge / microwave / other, every event, trained on houses 1,2,4,5,6, tested on house 3
+class          n precision  recall    F1
+fridge       341      0.14    0.01  0.02
+microwave     55      0.30    0.15  0.20
+other        553      0.58    0.94  0.71
+accuracy 0.558 on 949 events
+confusion (rows = truth, cols = predicted): ['fridge', 'microwave', 'other']
+[[  3   0 338]
+ [  4   8  43]
+ [ 15  19 519]]
+
+TM3 - fridge / microwave / other, every event, trained on house 3's first half, tested on its second half
+class          n precision  recall    F1
+fridge       172      0.92    0.78  0.85
+microwave     33      1.00    0.09  0.17
+other        300      0.82    0.97  0.89
+accuracy 0.848 on 505 events
+confusion (rows = truth, cols = predicted): ['fridge', 'microwave', 'other']
+[[135   0  37]
+ [  2   3  28]
+ [ 10   0 290]]
+
+mean (min-max) over seeds 1-5, precision / recall
+TM2: fridge P 0.97 (0.95-0.98) R 0.95 (0.94-0.96); microwave P 0.73 (0.69-0.76) R 0.82 (0.71-0.91)
+TM3x: fridge P 0.23 (0.14-0.30) R 0.01 (0.01-0.01); microwave P 0.30 (0.24-0.38) R 0.12 (0.04-0.20); other P 0.58 (0.58-0.58) R 0.96 (0.94-0.98)
+TM3: fridge P 0.91 (0.84-0.95) R 0.78 (0.73-0.84); microwave P 0.73 (0.00-1.00) R 0.08 (0.00-0.18); other P 0.81 (0.79-0.83) R 0.95 (0.91-0.98)
