@@ -1,0 +1,7 @@
+[监控] 0:10 内存 471 MB/3 GB（+471 MB），CPU 76%，进程 1，硬盘剩 7.0 GB，交换 4.1 GB　⚠ 内存在涨，照这样约 55 秒后到上限
+clips 450
+features: max relative difference 6.21e-03, median 2.89e-05
+quantised input: clips with any differing value 240, max differing values in a clip 56 of 19008
+INT8 model, same input: logits bit-identical in 450/450
+end to end (C front-end + C model vs Python): same top class in 449/450
+[监控] 结束：退出码 0，用时 15.6 秒，内存峰值 471 MB
