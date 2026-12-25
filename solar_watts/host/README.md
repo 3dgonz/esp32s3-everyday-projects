@@ -53,7 +53,9 @@ The first version returned zero when the sun was below 5 degrees (zenith over 85
 
 To make a table for another tilt, change `tilt` in kan-lookup's `kantab/data/physics.py` (`_pv`) and retrain.
 
-**Emulator** (esp32sim 0.4.0, `../../emulator/sim.py`): the sketch's self-test matched the host on 16 of 16 points bit for bit; it fetched a live Open-Meteo forecast, and its 48 hours matched `chain_host` to the printed precision (5e-6 kW) and pvlib to within 0.038 kW of 6.6 kW. The emulator's microseconds-per-call figure is not a real timing.
+**Emulator** (esp32sim 0.4.0, `../../emulator/sim.py`): the sketch's self-test matched the host on 16 of 16 points bit for bit; it fetched a live Open-Meteo forecast for Auckland, and its 48 hours (6.6 kW of panels, 5 kW inverter, 14 % losses) matched `chain_host` to the printed precision (5e-6 kW) and pvlib to within 0.032 kW; 48-hour total 66.16 kWh against pvlib's 66.30. The phone page and `/api` answered. The emulator's microseconds-per-call figure is not a real timing.
+
+The sketch takes 14 % off for inverter, wiring, dirt and mismatch losses (PVWatts's default) and caps the result at the inverter's rating. The year figures above are the panel's own (DC) output, without either.
 
 Not done: a real board (ours was busy with other work), a real solar system to compare against, the LED colours.
 

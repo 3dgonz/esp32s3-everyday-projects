@@ -24,6 +24,9 @@
 const double LAT = -36.85, LON = 174.76;  // Auckland CBD. Use your own suburb (south is negative).
 const double PANEL_FACING = 0;            // compass: 0 north, 90 east, 180 south, 270 west
 const double SYSTEM_KW = 6.6;             // the panels' total rating (kW), not the inverter's
+const double INVERTER_KW = 5.0;           // the most your inverter can put out (kW)
+const double LOSSES = 0.14;               // inverter, wiring, dirt and mismatch: PVWatts's default 14 %.
+                                          // Set 0 to see what the panels themselves make (DC).
 // The table was made for a 30 degree tilt. On a 20 degree roof it reads about 2-4 % high over a year
 // and 11-15 % high in June (host/README.md has the numbers and how to make a table for your tilt).
 
@@ -85,7 +88,8 @@ bool fetchForecast() {
     // Open-Meteo's sunlight is the average of the hour before the time stamp: use the sun at half past.
     SunPos s = sunPosition(x.t - 1800.0, LAT, LON);
     x.zenith = s.zenith;
-    x.kw = panelShare(x.dni, x.dhi, s.zenith, s.azimuth, PANEL_FACING, x.temp, x.wind) * SYSTEM_KW;
+    double dc = panelShare(x.dni, x.dhi, s.zenith, s.azimuth, PANEL_FACING, x.temp, x.wind) * SYSTEM_KW;
+    x.kw = fmin(dc * (1.0 - LOSSES), INVERTER_KW);
   }
   nHours = HOURS;
   return true;
