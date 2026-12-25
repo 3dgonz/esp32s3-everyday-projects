@@ -10,3 +10,7 @@ appliance_spotter/host/data/
 appliance_spotter/host/events
 appliance_spotter/host/events_tm
 appliance_spotter/replay_data.h
+
+solar_watts/host/weather_*.json
+solar_watts/host/chain_host
+solar_watts/host/check_kernel

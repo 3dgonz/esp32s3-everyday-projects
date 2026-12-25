@@ -1,0 +1,6 @@
+sun below 5 deg (zenith > 85)  hours   1808  RMSE  1.067 W  worst   5.76 W  energy missed   +0.61 kWh (+0.033% of all)
+diffuse under 20 W/m2          hours    214  RMSE  1.851 W  worst   5.15 W  energy missed   +0.29 kWh (+0.015% of all)
+DNI over 1000                  hours     17  RMSE  1.488 W  worst   3.79 W  energy missed   -0.02 kWh (-0.001% of all)
+wind over 12 m/s               hours    363  RMSE  0.639 W  worst   3.54 W  energy missed   -0.04 kWh (-0.002% of all)
+air under -10 or over 45 C     hours      0  RMSE  0.000 W  worst   0.00 W  energy missed   +0.00 kWh (+0.000% of all)
+inside the box                 hours  19565  RMSE  0.418 W  worst   5.39 W  energy missed   +1.22 kWh (+0.065% of all)

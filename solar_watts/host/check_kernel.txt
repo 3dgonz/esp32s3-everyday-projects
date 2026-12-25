@@ -1,0 +1,4 @@
+12000 inputs, 12000 bit-identical to lin16_forward_ref
+C vs PyTorch table: max |diff| 8.84e-03 W
+RMSE vs pvlib: C 0.2611 W, PyTorch 0.2611 W; worst |error| 4.981 W of a 220 W panel (test outputs up to 356 W)
+wrote selftest.h
