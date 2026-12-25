@@ -1,5 +1,5 @@
 // A pvlib solar-panel model stored as a KAN table: 30 KB of int16 tables, read with linear interpolation.
-// Method and training code: Hubert, "KAN Tables for Firmware" (arXiv:2612.29703), github.com/enthropy7/kan-lookup.
+// Method and training code: Yankovskiy, "KAN Tables for Firmware" (arXiv:2612.29703), github.com/enthropy7/kan-lookup.
 // The kernel follows lin16_forward_ref in that repository's c/kernels.c (Apache-2.0).
 #pragma once
 #include <math.h>

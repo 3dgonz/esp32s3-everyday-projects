@@ -1,7 +1,7 @@
 // Solar output estimate for an ESP32-S3 (YD-ESP32-23 or any S3 with an RGB LED on GPIO48).
 // Every hour it downloads Open-Meteo's forecast (direct and diffuse sunlight, air temperature, wind),
 // works out where the sun is, and runs a pvlib solar-panel model that lives in a 30 KB lookup table
-// (a "KAN table", after Hubert, arXiv:2612.29703). Phone page: http://solar-watts.local/
+// (a "KAN table", after Yankovskiy, arXiv:2612.29703). Phone page: http://solar-watts.local/
 // LED: green = over half your system's rating right now, amber = a fifth to a half, off = less.
 #include <WiFi.h>
 #include <WebServer.h>

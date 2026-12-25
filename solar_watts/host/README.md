@@ -1,11 +1,11 @@
 # Checking solar_watts on a computer
 
-The sketch's model is the `pv_chain6` solar-panel model from H. Hubert, *KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models* (arXiv:2612.29703), code at [enthropy7/kan-lookup](https://github.com/enthropy7/kan-lookup) (Apache-2.0). It is pvlib 0.14's chain for a Canadian Solar CS5P-220M panel at a 30 degree tilt: Hay-Davies sky model, SAPM cell temperature, angle-of-incidence loss, First Solar spectral factor and the single-diode model. Six inputs: direct normal and diffuse sunlight, sun zenith, sun direction relative to the panel, air temperature and wind.
+The sketch's model is the `pv_chain6` solar-panel model from S. Yankovskiy, *KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models* (arXiv:2612.29703), code at [enthropy7/kan-lookup](https://github.com/enthropy7/kan-lookup) (Apache-2.0). It is pvlib 0.14's chain for a Canadian Solar CS5P-220M panel at a 30 degree tilt: Hay-Davies sky model, SAPM cell temperature, angle-of-incidence loss, First Solar spectral factor and the single-diode model. Six inputs: direct normal and diffuse sunlight, sun zenith, sun direction relative to the panel, air temperature and wind.
 
 ## Steps
 
 ```bash
-git clone https://github.com/enthropy7/kan-lookup   # we used commit 7dbc352
+git clone https://github.com/enthropy7/kan-lookup   # we used commit 7dbc352 (paper tag arxiv-v1 is 2d87656; same kantab/ and c/ code)
 python -m venv venv && venv/bin/pip install torch==2.13.0 pvlib==0.14.0 scikit-learn numpy pandas
 export KANLOOKUP=$PWD/kan-lookup
 
