@@ -1,0 +1,11 @@
+{
+  "fqbn": "esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M,PartitionScheme=app3M_fat9M_16MB",
+  "baseline_flash": 264711,
+  "baseline_globals": 22068,
+  "lamp_flash": 292154,
+  "lamp_globals": 22644,
+  "dcp_layer_flash": 27443,
+  "dcp_layer_globals": 576,
+  "dcp_layer_flash_kb": 26.8,
+  "dcp_layer_globals_kb": 0.6
+}

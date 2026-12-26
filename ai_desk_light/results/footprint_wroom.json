@@ -1,0 +1,11 @@
+{
+  "fqbn": "esp32:esp32:esp32",
+  "baseline_flash": 254772,
+  "baseline_globals": 22100,
+  "lamp_flash": 283107,
+  "lamp_globals": 22744,
+  "dcp_layer_flash": 28335,
+  "dcp_layer_globals": 644,
+  "dcp_layer_flash_kb": 27.7,
+  "dcp_layer_globals_kb": 0.6
+}

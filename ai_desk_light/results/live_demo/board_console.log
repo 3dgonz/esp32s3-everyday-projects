@@ -1,0 +1,38 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT)
+configspi:0x00000008
+SPIWP:0x00
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+
+ai_desk_light: Wi-Fi mode, DCP over TCP with signed frames
+ready: 10.0.2.15 port 7070 (secret 32 bytes)
+bridge connected from 10.0.2.2
+set_colour 70,130,220
+LED -> 0,0,0
+set_brightness 30.0%
+LED -> 5,10,17
+bridge connected from 10.0.2.2
+set_label "Dinner's ready"
+blink 3 x 300 ms
+LED -> 5,10,17
+LED -> 0,0,0
+LED -> 5,10,17
+LED -> 0,0,0
+LED -> 5,10,17
+LED -> 0,0,0
+LED -> 5,10,17
+bridge connected from 10.0.2.2
+bridge connected from 10.0.2.2
+set_brightness 100.0%
+LED -> 18,33,55
+bridge connected from 10.0.2.2
+bridge connected from 10.0.2.2
+set_colour 255,169,87
+LED -> 64,42,22
+set_brightness 100.0%
+LED -> 64,42,22

@@ -1,0 +1,230 @@
+[
+ {
+  "test": "read_state",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "r": 255,
+   "g": 160,
+   "b": 60,
+   "level": 0.0,
+   "label": "",
+   "uptime_s": 33,
+   "calls": 1
+  }
+ },
+ {
+  "test": "set_colour(0,120,255)",
+  "want": "ok",
+  "got": "ok",
+  "pass": true
+ },
+ {
+  "test": "set_brightness(40)",
+  "want": "ok",
+  "got": "ok",
+  "pass": true
+ },
+ {
+  "test": "read_state shows 0,120,255 @40",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "r": 0,
+   "g": 120,
+   "b": 255,
+   "level": 40.0,
+   "label": "",
+   "uptime_s": 33,
+   "calls": 4
+  }
+ },
+ {
+  "test": "dry-run set_brightness(90)",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "would_set": 90.0
+  }
+ },
+ {
+  "test": "dry-run left level at 40",
+  "want": "ok",
+  "got": "ok",
+  "pass": true
+ },
+ {
+  "test": "set_brightness(150)",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "'level'=150.0 outside [0.0, 100.0]"
+  }
+ },
+ {
+  "test": "set_brightness(-10)",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "'level'=-10.0 outside [0.0, 100.0]"
+  }
+ },
+ {
+  "test": "set_brightness('bright')",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "'level' cannot be coerced to float: could not convert string to float: 'bright'"
+  }
+ },
+ {
+  "test": "set_colour(r=300)",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "'r'=300 outside [0.0, 255.0]"
+  }
+ },
+ {
+  "test": "set_brightness + unknown param",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "unknown parameters: ['fade']"
+  }
+ },
+ {
+  "test": "unknown intent factory_reset",
+  "want": "unknown_intent",
+  "got": "unknown_intent",
+  "pass": true,
+  "data": {
+   "intent": "factory_reset"
+  }
+ },
+ {
+  "test": "reboot without light.admin",
+  "want": "capability_required",
+  "got": "capability_required",
+  "pass": true,
+  "data": {
+   "message": "missing capability 'light.admin'"
+  }
+ },
+ {
+  "test": "set_label('Dinner's ready!')",
+  "want": "ok",
+  "got": "ok",
+  "pass": true
+ },
+ {
+  "test": "set_label(injection text)",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "'text' length 38 exceeds max_length 24"
+  }
+ },
+ {
+  "test": "set_label(2000 x A)",
+  "want": "range",
+  "got": "range",
+  "pass": true,
+  "data": {
+   "message": "'text' length 2000 exceeds max_length 24"
+  }
+ },
+ {
+  "test": "blink(3, 200 ms)",
+  "want": "ok",
+  "got": "ok",
+  "pass": true
+ },
+ {
+  "test": "read_state during blink (non-blocking)",
+  "want": "ok",
+  "got": "ok",
+  "pass": true
+ },
+ {
+  "test": "200 x read_state all ok",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "median_ms": 3.52,
+   "p90_ms": 4.67,
+   "note": "wall time; meaningless in the emulator"
+  }
+ },
+ {
+  "test": "raw unsigned frame",
+  "want": "no reply",
+  "got": "no reply",
+  "pass": true
+ },
+ {
+  "test": "raw frame, wrong key",
+  "want": "no reply",
+  "got": "no reply",
+  "pass": true
+ },
+ {
+  "test": "raw signed set_brightness(500): device check",
+  "want": "error",
+  "got": "error",
+  "pass": true
+ },
+ {
+  "test": "replayed old signed frame (no replay guard)",
+  "want": "accepted",
+  "got": "accepted",
+  "pass": true,
+  "data": {
+   "note": "DCP v0.3 firmware does not track seq; a captured frame can be resent"
+  }
+ },
+ {
+  "test": "raw signed reboot dry-run",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "would_reboot": true
+  }
+ },
+ {
+  "test": "admin: reboot dry-run",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "would_reboot": true
+  }
+ },
+ {
+  "test": "admin: reboot (no reply expected)",
+  "want": "busy",
+  "got": "busy",
+  "pass": true
+ },
+ {
+  "test": "back after reboot",
+  "want": "ok",
+  "got": "ok",
+  "pass": true,
+  "data": {
+   "uptime_s": 3,
+   "wall_s": 1.3
+  }
+ }
+]

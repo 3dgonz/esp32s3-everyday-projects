@@ -1,0 +1,49 @@
+dcp: 0.3
+device:
+  id:     desk-light-01
+  model:  yd_esp32_23_rgb
+  vendor: 3dgo.co.nz
+
+# The onboard RGB LED of a YD-ESP32-23 (ESP32-S3 N16R8) as an AI-controlled
+# desk light. The AI gets light.read and light.write. light.admin (reboot)
+# is deliberately left out of the default grant.
+
+intents:
+  - name: set_colour
+    params:
+      r: { type: int, range: [0, 255] }
+      g: { type: int, range: [0, 255] }
+      b: { type: int, range: [0, 255] }
+    capability: light.write
+    idempotent: true
+    dry_run: true
+
+  - name: set_brightness
+    params:
+      level: { type: float, unit: percent, range: [0, 100] }
+    capability: light.write
+    idempotent: true
+    dry_run: true
+
+  - name: read_state
+    capability: light.read
+
+  - name: blink
+    params:
+      times:  { type: int,      range: [1, 10],      default: 3 }
+      period: { type: duration, unit: ms, range: [100, 1000], default: 300 }
+    capability: light.write
+    idempotent: false
+    dry_run: true
+
+  - name: set_label
+    params:
+      text: { type: string, max_length: 24, pattern: "[A-Za-z0-9 .,:'!?-]*" }
+    capability: light.write
+    idempotent: true
+    dry_run: true
+
+  - name: reboot
+    capability: light.admin
+    idempotent: false
+    dry_run: true
