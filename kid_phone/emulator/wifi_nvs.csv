@@ -1,0 +1,4 @@
+key,type,encoding,value
+kidphone,namespace,,
+w0_ssid,data,string,simnet
+w0_pass,data,string,simpassword

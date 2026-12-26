@@ -1,0 +1,25 @@
+--- a/src/usb_audio.c	2026-12-27 00:08:26
++++ b/src/usb_audio.c	2026-12-27 00:12:40
+@@ -643,9 +643,14 @@
+     s_evt_q = xQueueCreate(16, sizeof(evt_t));
+     assert(s_lock && s_evt_q);
+ 
++#ifdef KIDPHONE_EMULATOR   /* 3DGo emulator test: esp32sim has no USB-OTG controller */
++    ESP_LOGW(TAG, "emulator build: USB host not started (no handset)");
++    (void)control_task; (void)usb_lib_task;
++#else
+     TaskHandle_t ctrl = NULL;
+     xTaskCreatePinnedToCore(control_task, "uac_ctrl", 6144, NULL, 4, &ctrl, 0);
+     xTaskCreatePinnedToCore(usb_lib_task, "usb_lib", 4096, (void *)ctrl, 10, NULL, 0);
++#endif
+ }
+ 
+ bool usb_audio_handset_connected(void)
+--- a/src/CMakeLists.txt	2026-12-27 00:08:26
++++ b/src/CMakeLists.txt	2026-12-27 00:12:40
+@@ -47,3 +47,5 @@
+                        REQUIRES usb esp_timer driver g711 resampler
+                                 esp_wifi esp_netif esp_event nvs_flash lwip mbedtls
+                                 esp_http_client esp_http_server json esp_driver_uart esp_driver_ledc esp_app_format esp-tls)
++
++target_compile_definitions(${COMPONENT_LIB} PRIVATE KIDPHONE_EMULATOR=1)
