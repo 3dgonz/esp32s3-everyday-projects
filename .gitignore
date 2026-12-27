@@ -16,3 +16,4 @@ solar_watts/host/chain_host
 solar_watts/host/check_kernel
 ai_desk_light/host/audit.jsonl
 *.hex
+traffic_forecast/flow_data.h
