@@ -1,0 +1,6 @@
+# Copy to sdkconfig.defaults.local (git ignores it) and fill in, or leave it
+# out and set the network from your phone through the bitbang-XXXX access point.
+CONFIG_BITBANG_WIFI_SSID="your-network"
+CONFIG_BITBANG_WIFI_PASSWORD="your-password"
+# Optional second lock on both links:
+# CONFIG_BITBANG_PIN="123456"

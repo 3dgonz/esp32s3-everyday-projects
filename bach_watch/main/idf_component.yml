@@ -1,0 +1,4 @@
+dependencies:
+  idf: ">=5.5"
+  richlegrand/bitbang: "*"
+  espressif/led_strip: "^3.0.0"

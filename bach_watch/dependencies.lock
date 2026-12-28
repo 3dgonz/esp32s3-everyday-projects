@@ -1,0 +1,427 @@
+dependencies:
+  espressif/esp_websocket_client:
+    component_hash: f77326f0e1c38da4e9c97e17c5d649b0dd13027f2645e720e48db269638fd622
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.4.0
+  espressif/led_strip:
+    component_hash: 027f68f2b57b0dca1d68dff6cc1139d9093825aa808c2bc3ca42bb2ce530fce9
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.1.1
+  espressif/qrcode:
+    component_hash: 3b493771bc5d6ad30cbf87c25bf784aada8a08c941504355b55d6b75518ed7bc
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.1.0~2
+  idf:
+    source:
+      type: idf
+    version: 5.5.4
+  richlegrand/app_webrtc:
+    component_hash: 808819099eb6b8ad78cf208d04aa2d7ba2f3940a7d004b2be19bb2db48ee4e0e
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/esp_webrtc_utils
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/kvs_utils
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/media_stream_if
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/state_machine
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang:
+    component_hash: 1f0e6f4569b0e418d3349fb171d62a1af7a75e85e79e1a265a62c5b409b13585
+    dependencies:
+    - name: espressif/qrcode
+      registry_url: https://components.espressif.com
+      require: private
+      version: ^0.1.0
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/app_webrtc
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_console
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_httpd
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_ota
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_settings
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_signaling
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_stream
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/kvs_webrtc
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_access:
+    component_hash: f0eea8b70c983900643d166f4b7b87d62f400f99a7fa1c6b73bbb789592b2426
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_console:
+    component_hash: 1484c87c69d760b752616760a7ce4e6e3952a9a3f063f6a293a51bf3955c5b55
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/bitbang_signaling
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_httpd:
+    component_hash: f71addd286de4ee3112bd4d38176496ac2a0e43697794acd38fcc35b1b738786
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/bitbang_console
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_ota
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_settings
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_signaling
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_ota:
+    component_hash: 6f12eefd7e4aaeb99a73a553600cf653f4a1b57fe59e45dcbb347a1142e72d0d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_settings:
+    component_hash: c88aa5afc7515ecbada2d6be1441fc08af5e505d06943d6d74c494d8a923c422
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/bitbang_access
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_signaling
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_signaling:
+    component_hash: a0170cb7da8a097deb3bf1fa8f386cf8ca0a82034bd4696b8b25e2fa793f1104
+    dependencies:
+    - name: espressif/esp_websocket_client
+      registry_url: https://components.espressif.com
+      require: private
+      version: ~1.4.0
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/app_webrtc
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/bitbang_access
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/bitbang_stream:
+    component_hash: 3d2b53a00abd27f1b35cd1425dd2b1121d143d3310c7cb4cba4812c5e2f4929d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/app_webrtc
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/credential:
+    component_hash: ad9c77e890bfb19bc3727d0550e8340d5e2653cf82a17fff6533fcec1800b814
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/kvs_utils
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/esp_usrsctp:
+    component_hash: d966d16da14d7707807ba669121ae95fa4ee93337cd76c33ee924acac1cef611
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/esp_webrtc_utils:
+    component_hash: c481af55fedd74c9e23936d96ed9c4c4521fca9fa534879c2e363dd173509d5f
+    dependencies:
+    - name: espressif/esp_hosted
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: target in [esp32p4]
+      version: '*'
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/kvs_utils:
+    component_hash: 9d5b5b50726c5fe0cef60a9853e598e26b0a9a25f341b2d78f809a6b69773423
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/esp_webrtc_utils
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/kvs_webrtc:
+    component_hash: 6a28e4dd3baac640cb2d033a9732d9596bbacdc59579db7beaedcb150351cbbd
+    dependencies:
+    - name: espressif/esp_websocket_client
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/app_webrtc
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/credential
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/esp_usrsctp
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/esp_webrtc_utils
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/kvs_utils
+      registry_url: https://components.espressif.com
+      require: public
+      version: 0.2.2
+    - name: richlegrand/libsrtp2
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/libwebsockets
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/media_stream_if
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    - name: richlegrand/state_machine
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/libsrtp2:
+    component_hash: c08156b5021f9304eb0e1335d4e48f02d9bfe7cae70a5275063d1c220f219a4e
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/libwebsockets:
+    component_hash: 76be16cdc42489c43b855fbcd8efaceacc3aa71288cfa57cd6b2658e5b766b00
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/media_stream_if:
+    component_hash: 75045a93fed3130ecd8e0815e44d55e173b1d8c3bf98dda152e9469f71155b5e
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+  richlegrand/state_machine:
+    component_hash: add554aef546d359866c0d7a400787b61bb919444cabffbee50acd55a14fafaa
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.5'
+    - name: richlegrand/kvs_utils
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.2.2
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32
+    - esp32s3
+    version: 0.2.2
+direct_dependencies:
+- espressif/led_strip
+- idf
+- richlegrand/bitbang
+manifest_hash: 0eb0fa34e63575ae5958d7f741092a17ec5619a0e035d5b7d4d98d233c7a66b4
+target: esp32s3
+version: 2.0.0
