@@ -1,0 +1,25 @@
+analogRead taken as 12 us
+  soft to hard: [pad 0 v28 @200.8ms] [pad 1 v53 @500.9ms] [pad 2 v92 @800.9ms] [pad 3 v127 @1100.9ms] [pad 4 v127 @1400.8ms] [pad 5 v127 @1700.6ms]
+  ring + rebound + strike: [pad 2 v127 @200.9ms] [pad 2 v116 @360.9ms]
+  hard hit + 15% leak, guard on : [pad 1 v127 @201.1ms]
+  hard hit + 15% leak, guard off: [pad 1 v127 @200.5ms] [pad 2 v67 @201.1ms]
+  three pads at once: [pad 0 v114 @201.4ms] [pad 2 v115 @201.4ms] [pad 4 v115 @201.4ms]
+  paper's code with its guard in milliseconds (as published): identical notes and velocities in 160 of 200 sessions (5749 notes)
+  paper's code with its guard in microseconds: identical notes and velocities in 200 of 200 sessions (5748 notes)
+analogRead taken as 25 us
+  soft to hard: [pad 0 v31 @200.9ms] [pad 1 v53 @501.0ms] [pad 2 v91 @801.0ms] [pad 3 v127 @1100.9ms] [pad 4 v127 @1400.9ms] [pad 5 v127 @1700.6ms]
+  ring + rebound + strike: [pad 2 v127 @200.9ms] [pad 2 v118 @360.9ms]
+  hard hit + 15% leak, guard on : [pad 1 v127 @201.0ms]
+  hard hit + 15% leak, guard off: [pad 1 v127 @200.6ms] [pad 2 v65 @201.0ms]
+  three pads at once: [pad 2 v43 @201.5ms] [pad 0 v114 @201.5ms] [pad 4 v117 @201.5ms]
+  paper's code with its guard in milliseconds (as published): identical notes and velocities in 164 of 200 sessions (5749 notes)
+  paper's code with its guard in microseconds: identical notes and velocities in 200 of 200 sessions (5748 notes)
+analogRead taken as 50 us
+  soft to hard: [pad 0 v29 @200.8ms] [pad 1 v53 @500.8ms] [pad 2 v90 @800.8ms] [pad 3 v127 @1100.8ms] [pad 4 v127 @1400.8ms] [pad 5 v127 @1700.8ms]
+  ring + rebound + strike: [pad 2 v127 @200.9ms] [pad 2 v116 @360.8ms]
+  hard hit + 15% leak, guard on : [pad 1 v127 @201.0ms]
+  hard hit + 15% leak, guard off: [pad 1 v127 @200.6ms] [pad 2 v66 @201.0ms]
+  three pads at once: [pad 0 v115 @201.6ms] [pad 2 v116 @201.6ms] [pad 4 v116 @201.6ms]
+  paper's code with its guard in milliseconds (as published): identical notes and velocities in 170 of 200 sessions (5749 notes)
+  paper's code with its guard in microseconds: identical notes and velocities in 200 of 200 sessions (5747 notes)
+91 checks, 0 failed
