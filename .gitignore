@@ -17,3 +17,4 @@ solar_watts/host/check_kernel
 ai_desk_light/host/audit.jsonl
 *.hex
 traffic_forecast/flow_data.h
+pong_learner/host/desktop_run
