@@ -1,0 +1,13 @@
+build/
+build-disk/
+build-bios/
+tiny386/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+# made by fetch_tiny386.sh and make_disk.sh (SeaBIOS and FreeDOS, downloaded)
+fs/bios.bin
+fs/vgabios.bin
+fs/*.img
+host/drive_raw.log
+drive_raw.log

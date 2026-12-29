@@ -1,0 +1,9 @@
+@ECHO OFF
+SET DOSDIR=A:\FREEDOS
+SET PATH=A:\FREEDOS\BIN;A:\GAMES;A:\BASIC
+SET DIRCMD=/OGN
+PROMPT $P$G
+ECHO.
+ECHO  FreeDOS 1.4 on an ESP32-S3 (tiny386 emulator, 386 CPU)
+ECHO  Type TRY for a list of things to try.
+ECHO.
