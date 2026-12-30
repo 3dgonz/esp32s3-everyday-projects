@@ -1,0 +1,20 @@
+building pendulum_learner
+  | pendulum_learner: solver-free UDE training (TinyUDE, arXiv:2609.26972)
+  | RUN seed 1  noise 1.0%  case A  push flag on  reservoir 4096  learner 114040 bytes
+  | CAL sigma_rel 0.0087  omega_c 2.906 rad/s  m 30  SNR2 3.54  lambda2 0.00  x_rms 0.466 1.350  s1 1.350 4.225  s2 4.231 12.177  sigma 0.00393 0.01211  cal_n 1794
+  | STREAM done: 11538 windows, 0 rejected by the gate (0.0%), 462 skipped after pushes, 11538 kept, 972 updates while streaming
+  | RESULT field_err 0.0052  visited 0.0033 (807 of 1681 grid points)  c_hat 0.395 (should be 0.400)  rollout_8s learnt 0.0235 known-only 1.1697  m 30  us/update 3532  us/tick 8.5
+  | DONE in 36.6 s  (1 Adam step on 64 samples: 3532 us = 8.8% of a 40 ms slot at 25 Hz)
+  | Damping learnt by the network: 0.395 per second (should be 0.400). Free heap 227848, largest block 172020
+  | READY  r=run again  0-5=noise %  a/b/c=case  f=push flag
+  | noise 5%
+  | case B
+  | RUN seed 2  noise 5.0%  case B  push flag on  reservoir 4096  learner 114040 bytes
+  | CAL sigma_rel 0.0431  omega_c 2.916 rad/s  m 41  SNR2 1.39  lambda2 0.00  x_rms 0.481 1.376  s1 1.375 4.329  s2 4.456 12.475  sigma 0.02076 0.05918  cal_n 1794
+  | STREAM done: 11368 windows, 0 rejected by the gate (0.0%), 632 skipped after pushes, 11368 kept, 966 updates while streaming
+  | RESULT field_err 0.0057  visited 0.0047 (647 of 1681 grid points)  c_hat -0.020 (should be 0.000)  rollout_8s learnt 0.0464 known-only 0.4260  m 41  us/update 3528  us/tick 8.0
+  | DONE in 36.6 s  (1 Adam step on 64 samples: 3528 us = 8.8% of a 40 ms slot at 25 Hz)
+  | Damping learnt by the network: -0.020 per second (should be 0, the physics already has it). Free heap 227848, largest block 172020
+  | READY
+ran in 82.7 s
+PASS serial: should be 0, the physics
