@@ -20,3 +20,4 @@ traffic_forecast/flow_data.h
 pong_learner/host/desktop_run
 pendulum_learner/host/desktop_run_b2048
 pendulum_learner/host/desktop_run_d
+pendulum_learner/host/desktop_run
