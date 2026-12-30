@@ -1,0 +1,9 @@
+# Build AirUSB with ESPHome 2026.12+: keep ESP-IDF on 5.5.x, where the
+# USB Host library (usb/usb_host.h) is still part of ESP-IDF itself.
+packages:
+  airusb: !include airusb.yaml
+
+esp32:
+  framework:
+    type: esp-idf
+    version: 5.5.6
