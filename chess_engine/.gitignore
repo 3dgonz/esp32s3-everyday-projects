@@ -1,0 +1,11 @@
+tinypawn/
+tinypawn_usb/
+goliath.bin
+out/
+emulator/uci_pc
+emulator/positions.txt
+emulator/pc_results.txt
+emulator/flash.bin
+emulator/steps.txt
+emulator/emulator.log
+__pycache__/
