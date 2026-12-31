@@ -1,0 +1,7 @@
+round 1 v1 initial          v=1 resumed=0 bank_change=0 bytes_changed=57924 pages=229 weight_erases=0 aux_erases=0 flash_ops=233  bytes wrong 0  test 240/240
+round 1 v2 speaker theo     v=2 resumed=0 bank_change=0 bytes_changed=4500 pages=226 weight_erases=0 aux_erases=0 flash_ops=230  bytes wrong 0  test 80/80
+round 1 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 80/80
+round 1 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 78/80
+round 1 v5 digit 8          v=5 resumed=0 bank_change=0 bytes_changed=3604 pages=220 weight_erases=0 aux_erases=0 flash_ops=224  bytes wrong 0  test 48/60
+round 1 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 54/60
+TOTAL {'installs': 6, 'interrupted': 0, 'wrong_bytes': 0, 'wrong_aux': 0, 'predictions': 600, 'mismatched': 0, 'max_diff': 4.57763671875e-05, 'weight_erases': 0, 'aux_erases': 6, 'bank_changes': 1, 'resumed': 0, 'chaos_ops': '0 armed'} restarts seen 0

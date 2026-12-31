@@ -1,0 +1,14 @@
+10 seeds, 5 updates each
+
+method      all seen %  current % all, upd 1-5  changed  download KB  erased blocks/seq
+inplace          97.13      95.75        98.33     4000         12.6                0.0
+rounding         97.64      97.00        98.14    10540         21.3                0.0
+auxonly          95.08      94.75        97.26        0          5.8                0.0
+full             97.23      95.83        98.27    31470         44.0               75.0
+
+InPlace minus each method, all seen data, updates 4-5 (95 % bootstrap interval over seeds):
+  vs full      -0.10 points (-1.09 to +0.85)
+  vs rounding  -0.51 points (-1.02 to -0.01)
+  vs auxonly   +2.05 points (+1.17 to +3.01)
+
+InPlace updates that would set a bit or need an erase: 0

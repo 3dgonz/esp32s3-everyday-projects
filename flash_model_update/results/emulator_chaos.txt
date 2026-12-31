@@ -1,0 +1,91 @@
+round 1 v1 initial          v=1 resumed=0 bank_change=0 bytes_changed=57924 pages=229 weight_erases=0 aux_erases=0 flash_ops=233  bytes wrong 0  test 10/10
+round 1 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=712 pages=64 weight_erases=0 aux_erases=0 flash_ops=65  bytes wrong 0  test 10/10
+round 1 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=3901 pages=213 weight_erases=0 aux_erases=0 flash_ops=214  bytes wrong 0  test 10/10
+round 1 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=3184 pages=200 weight_erases=0 aux_erases=0 flash_ops=201  bytes wrong 0  test 10/10
+round 1 v5 digit 8          v=5 resumed=0 bank_change=0 bytes_changed=3604 pages=220 weight_erases=0 aux_erases=0 flash_ops=224  bytes wrong 0  test 9/10
+round 1 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=2661 pages=171 weight_erases=0 aux_erases=0 flash_ops=172  bytes wrong 0  test 10/10
+round 2 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=9448 pages=38 weight_erases=0 aux_erases=0 flash_ops=39  bytes wrong 0  test 10/10
+round 2 v2 speaker theo     v=2 resumed=0 bank_change=0 bytes_changed=4500 pages=226 weight_erases=0 aux_erases=0 flash_ops=230  bytes wrong 0  test 10/10
+round 2 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=1643 pages=104 weight_erases=0 aux_erases=0 flash_ops=105  bytes wrong 0  test 10/10
+round 2 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 10/10
+round 2 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=1875 pages=123 weight_erases=0 aux_erases=0 flash_ops=124  bytes wrong 0  test 7/10
+round 2 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=2182 pages=146 weight_erases=0 aux_erases=0 flash_ops=147  bytes wrong 0  test 8/10
+round 3 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=4874 pages=20 weight_erases=0 aux_erases=0 flash_ops=21  bytes wrong 0  test 10/10
+round 3 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=2938 pages=197 weight_erases=0 aux_erases=0 flash_ops=198  bytes wrong 0  test 10/10
+round 3 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 10/10
+round 3 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 10/10
+round 3 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=1050 pages=66 weight_erases=0 aux_erases=0 flash_ops=67  bytes wrong 0  test 8/10
+round 3 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=1449 pages=95 weight_erases=0 aux_erases=0 flash_ops=96  bytes wrong 0  test 9/10
+round 4 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=48 pages=1 weight_erases=0 aux_erases=0 flash_ops=2  bytes wrong 0  test 10/10
+round 4 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=1685 pages=136 weight_erases=0 aux_erases=0 flash_ops=137  bytes wrong 0  test 10/10
+round 4 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=550 pages=36 weight_erases=0 aux_erases=0 flash_ops=37  bytes wrong 0  test 10/10
+round 4 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 9/10
+round 4 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=2558 pages=173 weight_erases=0 aux_erases=0 flash_ops=174  bytes wrong 0  test 6/10
+round 4 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 10/10
+round 5 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=6648 pages=27 weight_erases=0 aux_erases=0 flash_ops=28  bytes wrong 0  test 10/10
+round 5 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=4215 pages=222 weight_erases=0 aux_erases=0 flash_ops=223  bytes wrong 0  test 10/10
+round 5 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=223  bytes wrong 0  test 10/10
+round 5 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=1332 pages=98 weight_erases=0 aux_erases=0 flash_ops=99  bytes wrong 0  test 10/10
+round 5 v5 digit 8          v=5 resumed=0 bank_change=0 bytes_changed=3604 pages=220 weight_erases=0 aux_erases=0 flash_ops=224  bytes wrong 0  test 4/10
+round 5 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 6/10
+round 6 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=54870 pages=217 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 10/10
+round 6 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=1982 pages=156 weight_erases=0 aux_erases=0 flash_ops=157  bytes wrong 0  test 10/10
+round 6 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=698 pages=48 weight_erases=0 aux_erases=0 flash_ops=49  bytes wrong 0  test 10/10
+round 6 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=101 pages=7 weight_erases=0 aux_erases=0 flash_ops=8  bytes wrong 0  test 10/10
+round 6 v5 digit 8          v=5 resumed=0 bank_change=0 bytes_changed=3604 pages=220 weight_erases=0 aux_erases=0 flash_ops=224  bytes wrong 0  test 8/10
+round 6 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 10/10
+round 7 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=35068 pages=139 weight_erases=0 aux_erases=0 flash_ops=140  bytes wrong 0  test 10/10
+round 7 v2 speaker theo     v=2 resumed=0 bank_change=0 bytes_changed=4500 pages=226 weight_erases=0 aux_erases=0 flash_ops=230  bytes wrong 0  test 10/10
+round 7 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=449 pages=32 weight_erases=0 aux_erases=0 flash_ops=33  bytes wrong 0  test 10/10
+round 7 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 9/10
+round 7 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=2591 pages=175 weight_erases=0 aux_erases=0 flash_ops=176  bytes wrong 0  test 8/10
+round 7 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=3034 pages=189 weight_erases=0 aux_erases=0 flash_ops=190  bytes wrong 0  test 9/10
+round 8 v1 initial          v=1 resumed=0 bank_change=0 bytes_changed=57924 pages=229 weight_erases=0 aux_erases=0 flash_ops=233  bytes wrong 0  test 10/10
+round 8 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=1201 pages=98 weight_erases=0 aux_erases=0 flash_ops=99  bytes wrong 0  test 10/10
+round 8 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=2133 pages=138 weight_erases=0 aux_erases=0 flash_ops=139  bytes wrong 0  test 10/10
+round 8 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=3570 pages=212 weight_erases=0 aux_erases=0 flash_ops=213  bytes wrong 0  test 10/10
+round 8 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=2313 pages=155 weight_erases=0 aux_erases=0 flash_ops=156  bytes wrong 0  test 10/10
+round 8 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 10/10
+round 9 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=41661 pages=165 weight_erases=0 aux_erases=0 flash_ops=166  bytes wrong 0  test 10/10
+round 9 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=3374 pages=208 weight_erases=0 aux_erases=0 flash_ops=209  bytes wrong 0  test 10/10
+round 9 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 10/10
+round 9 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=799 pages=63 weight_erases=0 aux_erases=0 flash_ops=64  bytes wrong 0  test 10/10
+round 9 v5 digit 8          v=5 resumed=0 bank_change=0 bytes_changed=3604 pages=220 weight_erases=0 aux_erases=0 flash_ops=224  bytes wrong 0  test 6/10
+round 9 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 8/10
+round 10 v1 initial          v=1 resumed=0 bank_change=0 bytes_changed=57924 pages=229 weight_erases=0 aux_erases=0 flash_ops=233  bytes wrong 0  test 10/10
+round 10 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=1792 pages=142 weight_erases=0 aux_erases=0 flash_ops=143  bytes wrong 0  test 10/10
+round 10 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 10/10
+round 10 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=1910 pages=147 weight_erases=0 aux_erases=0 flash_ops=148  bytes wrong 0  test 10/10
+round 10 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=175 pages=13 weight_erases=0 aux_erases=0 flash_ops=14  bytes wrong 0  test 8/10
+round 10 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=1348 pages=90 weight_erases=0 aux_erases=0 flash_ops=91  bytes wrong 0  test 9/10
+round 11 v1 initial          v=1 resumed=0 bank_change=0 bytes_changed=57924 pages=229 weight_erases=0 aux_erases=0 flash_ops=233  bytes wrong 0  test 10/10
+round 11 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=942 pages=78 weight_erases=0 aux_erases=0 flash_ops=79  bytes wrong 0  test 10/10
+round 11 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 10/10
+round 11 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=631 pages=51 weight_erases=0 aux_erases=0 flash_ops=52  bytes wrong 0  test 9/10
+round 11 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=1050 pages=66 weight_erases=0 aux_erases=0 flash_ops=67  bytes wrong 0  test 8/10
+round 11 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=952 pages=65 weight_erases=0 aux_erases=0 flash_ops=66  bytes wrong 0  test 9/10
+round 12 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=45206 pages=179 weight_erases=0 aux_erases=0 flash_ops=180  bytes wrong 0  test 10/10
+round 12 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=747 pages=66 weight_erases=0 aux_erases=0 flash_ops=67  bytes wrong 0  test 10/10
+round 12 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 10/10
+round 12 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 10/10
+round 12 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=1730 pages=113 weight_erases=0 aux_erases=0 flash_ops=114  bytes wrong 0  test 6/10
+round 12 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=982 pages=67 weight_erases=0 aux_erases=0 flash_ops=68  bytes wrong 0  test 9/10
+round 13 v1 initial          v=1 resumed=0 bank_change=0 bytes_changed=57924 pages=229 weight_erases=0 aux_erases=0 flash_ops=233  bytes wrong 0  test 10/10
+round 13 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=3374 pages=208 weight_erases=0 aux_erases=0 flash_ops=209  bytes wrong 0  test 10/10
+round 13 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=938 pages=63 weight_erases=0 aux_erases=0 flash_ops=64  bytes wrong 0  test 10/10
+round 13 v4 speaker jackson  v=4 resumed=0 bank_change=1 bytes_changed=3752 pages=217 weight_erases=0 aux_erases=6 flash_ops=227  bytes wrong 0  test 10/10
+round 13 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=391 pages=26 weight_erases=0 aux_erases=0 flash_ops=27  bytes wrong 0  test 7/10
+round 13 v6 digit 9          v=6 resumed=1 bank_change=0 bytes_changed=438 pages=27 weight_erases=0 aux_erases=0 flash_ops=28  bytes wrong 0  test 10/10
+round 14 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=10720 pages=43 weight_erases=0 aux_erases=0 flash_ops=44  bytes wrong 0  test 10/10
+round 14 v2 speaker theo     v=2 resumed=1 bank_change=0 bytes_changed=2162 pages=173 weight_erases=0 aux_erases=0 flash_ops=174  bytes wrong 0  test 10/10
+round 14 v3 speaker george   v=3 resumed=0 bank_change=0 bytes_changed=4415 pages=222 weight_erases=0 aux_erases=0 flash_ops=226  bytes wrong 0  test 10/10
+round 14 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=1486 pages=111 weight_erases=0 aux_erases=0 flash_ops=112  bytes wrong 0  test 9/10
+round 14 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=2168 pages=144 weight_erases=0 aux_erases=0 flash_ops=145  bytes wrong 0  test 7/10
+round 14 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 8/10
+round 15 v1 initial          v=1 resumed=1 bank_change=0 bytes_changed=13000 pages=52 weight_erases=0 aux_erases=0 flash_ops=53  bytes wrong 0  test 10/10
+round 15 v2 speaker theo     v=2 resumed=0 bank_change=0 bytes_changed=4500 pages=226 weight_erases=0 aux_erases=0 flash_ops=230  bytes wrong 0  test 10/10
+round 15 v3 speaker george   v=3 resumed=1 bank_change=0 bytes_changed=2196 pages=144 weight_erases=0 aux_erases=0 flash_ops=145  bytes wrong 0  test 10/10
+round 15 v4 speaker jackson  v=4 resumed=1 bank_change=0 bytes_changed=575 pages=42 weight_erases=0 aux_erases=0 flash_ops=43  bytes wrong 0  test 10/10
+round 15 v5 digit 8          v=5 resumed=1 bank_change=0 bytes_changed=2947 pages=190 weight_erases=0 aux_erases=0 flash_ops=191  bytes wrong 0  test 8/10
+round 15 v6 digit 9          v=6 resumed=0 bank_change=0 bytes_changed=3558 pages=214 weight_erases=0 aux_erases=0 flash_ops=218  bytes wrong 0  test 8/10
+TOTAL {'installs': 90, 'interrupted': 77, 'wrong_bytes': 0, 'wrong_aux': 0, 'predictions': 900, 'mismatched': 0, 'max_diff': 4.57763671875e-05, 'weight_erases': 0, 'aux_erases': 36, 'bank_changes': 6, 'resumed': 59, 'chaos_ops': '89 armed'} restarts seen 77

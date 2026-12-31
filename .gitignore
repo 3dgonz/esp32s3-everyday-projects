@@ -21,3 +21,8 @@ pong_learner/host/desktop_run
 pendulum_learner/host/desktop_run_b2048
 pendulum_learner/host/desktop_run_d
 pendulum_learner/host/desktop_run
+flash_model_update/results/*.npz
+flash_model_update/results/.fsdd_features.npz
+flash_model_update/host/.closest_table.npy
+flash_model_update/host/__pycache__/
+flash_model_update/emulator/__pycache__/
