@@ -67,7 +67,7 @@ MIMII has four pumps (ids 00, 02, 04, 06) recorded with factory noise mixed in a
 
 At -6 dB the fixed encoder kept AUC 0.708 where the raw features fell to 0.608 and the untrained network to 0.586. The full tables are in `results/summary.md`.
 
-Per pump it varies a lot (fixed encoder, mean AUC over 5 seeds at 6 / 0 / -6 dB): pump 00 0.915 / 0.847 / 0.811, pump 02 0.759 / 0.799 / 0.773, pump 04 0.534 / 0.565 / 0.584, pump 06 0.754 / 0.730 / 0.663. On pump 04 the raw features score 0.975: the fault is visible in the spectrum, but our encoder throws it away.
+Per pump it varies a lot (fixed encoder, mean AUC over 5 seeds at 6 / 0 / -6 dB): pump 00 0.915 / 0.847 / 0.811, pump 02 0.759 / 0.799 / 0.773, pump 04 0.534 / 0.565 / 0.584, pump 06 0.754 / 0.730 / 0.663. On pump 04 the raw features score 0.977 (mean of 5 seeds): the fault is visible in the spectrum, but our encoder throws it away.
 
 **Is it just louder?** Partly. A detector that only compares loudness with the learning audio (same clips, same 3-second vote, seed 0) scores 0.962 / 0.758 / 0.686 / 0.739 on pumps 00 / 02 / 04 / 06 at 6 dB, against 0.958 / 0.874 / 0.698 / 0.739 for the fixed encoder. The encoder adds the most on pump 02 and in heavy noise.
 
