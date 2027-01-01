@@ -93,7 +93,7 @@ inline bool applyBambuReport(Printer& p, const uint8_t* payload, size_t len) {
   return true;
 }
 
-// ---- Moonraker (Klipper, Creality K1/K2 and others): one full answer per poll ----
+// ---- Moonraker (Klipper, Creality K2 and others): one full answer per poll ----
 // Reply to GET /printer/objects/query?print_stats=state,filename,print_duration,info
 //   &display_status=progress&virtual_sdcard=progress,layer,layer_count&extruder=temperature&heater_bed=temperature
 inline bool applyMoonrakerReply(Printer& p, const char* body, size_t len) {

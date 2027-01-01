@@ -2,7 +2,7 @@
 //
 // Watches up to four printers on your own network, no cloud and no account:
 //   Bambu Lab (X1, P1, A1, H2 ...) over the printer's local MQTT, with its LAN access code
-//   Klipper printers through Moonraker (Creality K1 / K2, Voron, Sovol, Elegoo Neptune 4 ...)
+//   Klipper printers through Moonraker (Creality K2, Voron, Sovol, Elegoo Neptune 4 ...)
 // The LED shows the printer that most needs you:
 //   red fast blink failed · amber blink paused · purple double blink access code refused
 //   blue finished (until you press BOOT) · green breathing printing, faster in the last 10 minutes

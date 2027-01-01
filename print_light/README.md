@@ -11,7 +11,7 @@ The ESP32-S3's onboard RGB LED shows what your 3D printers are doing, read strai
 | green breathing | printing; once a second in the last 10 minutes |
 | off | idle, or switched off |
 
-Up to four printers: **Bambu Lab** (local MQTT over TLS with the LAN access code) and **Klipper / Moonraker** (Creality K1 and K2, Voron, Sovol, Elegoo Neptune 4 ...). 9 pm to 7 am everything but red is dimmed to an eighth. A page at `http://<board>/` lists every printer with progress, time left, layer and temperatures; `/api` is the same as JSON. Read-only: it only sends status requests.
+Up to four printers: **Bambu Lab** (local MQTT over TLS with the LAN access code) and **Klipper / Moonraker** (Creality K2, Voron, Sovol, Elegoo Neptune 4 ...; any printer where port 7125 answers). 9 pm to 7 am everything but red is dimmed to an eighth. A page at `http://<board>/` lists every printer with progress, time left, layer and temperatures; `/api` is the same as JSON. Read-only: it only sends status requests.
 
 Write-up: [3dgo.co.nz/blog/esp32-s3-3d-printer-status-light-bambu-klipper](https://3dgo.co.nz/blog/esp32-s3-3d-printer-status-light-bambu-klipper/)
 
