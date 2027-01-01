@@ -1,0 +1,23 @@
+{
+ "print": {
+  "command": "push_status",
+  "gcode_state": "RUNNING",
+  "mc_percent": 44,
+  "mc_remaining_time": 295,
+  "layer_num": 44,
+  "total_layer_num": 1074,
+  "nozzle_temper": 214.875,
+  "nozzle_target_temper": 215,
+  "bed_temper": 54.96875,
+  "bed_target_temper": 55,
+  "subtask_name": "winderR03_gears-shafts-S_p1p_0101-202340",
+  "print_error": 0,
+  "wifi_signal": "-31dBm",
+  "lights_report": [
+   {
+    "node": "chamber_light",
+    "mode": "on"
+   }
+  ]
+ }
+}
