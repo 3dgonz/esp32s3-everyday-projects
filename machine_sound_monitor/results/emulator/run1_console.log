@@ -1,0 +1,523 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+
+Machine sound monitor (arXiv:2611.15465, 3DGo build)
+Learning: keep the machine running normally for the next 60 s.
+W 0 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=137 30ms
+W 1 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=154 30ms
+W 2 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=135 30ms
+W 3 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=150 30ms
+W 4 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=143 30ms
+W 5 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=145 30ms
+W 6 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=137 30ms
+W 7 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=140 30ms
+W 8 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=153 30ms
+W 9 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=139 30ms
+W 10 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=113 30ms
+W 11 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=111 30ms
+W 12 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=110 30ms
+W 13 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=113 30ms
+W 14 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=108 30ms
+W 15 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=111 30ms
+W 16 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=117 30ms
+W 17 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=114 30ms
+W 18 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=116 30ms
+W 19 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=111 30ms
+W 20 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=129 30ms
+W 21 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=131 30ms
+W 22 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=141 30ms
+W 23 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=144 30ms
+W 24 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=139 30ms
+W 25 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=139 30ms
+W 26 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=129 30ms
+W 27 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=141 30ms
+W 28 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=147 30ms
+W 29 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=143 30ms
+W 30 CHECK 3cee986d 00000000 0  d=0.0291 tau=0.0000 rms=150 30ms
+W 31 CHECK 3da52ee1 00000000 0  d=0.0807 tau=0.0000 rms=146 30ms
+W 32 CHECK 3e4abf48 00000000 0  d=0.1980 tau=0.0000 rms=130 30ms
+W 33 CHECK 3d81f0c7 00000000 0  d=0.0634 tau=0.0000 rms=153 30ms
+W 34 CHECK 3d28226a 00000000 0  d=0.0410 tau=0.0000 rms=143 30ms
+W 35 CHECK 3e583f7f 00000000 0  d=0.2112 tau=0.0000 rms=132 30ms
+W 36 CHECK 3d7414d7 00000000 0  d=0.0596 tau=0.0000 rms=132 30ms
+W 37 CHECK 3dbd5f4e 00000000 0  d=0.0925 tau=0.0000 rms=140 30ms
+W 38 CHECK 3e28f39c 00000000 0  d=0.1650 tau=0.0000 rms=125 30ms
+W 39 CHECK 3dbd5f4e 00000000 0  d=0.0925 tau=0.0000 rms=139 30ms
+W 40 CHECK 3e1b7a4a 00000000 0  d=0.1518 tau=0.0000 rms=134 30ms
+W 41 CHECK 3d224601 00000000 0  d=0.0396 tau=0.0000 rms=153 30ms
+W 42 CHECK 3e50961f 00000000 0  d=0.2037 tau=0.0000 rms=137 30ms
+W 43 CHECK 3d7e642a 00000000 0  d=0.0621 tau=0.0000 rms=159 30ms
+W 44 CHECK 3d28226a 00000000 0  d=0.0410 tau=0.0000 rms=142 30ms
+W 45 CHECK 3dbd5f4e 00000000 0  d=0.0925 tau=0.0000 rms=147 30ms
+W 46 CHECK 3cee986d 00000000 0  d=0.0291 tau=0.0000 rms=151 30ms
+W 47 CHECK 3dbd5f4e 00000000 0  d=0.0925 tau=0.0000 rms=146 30ms
+W 48 CHECK 3da52ee1 00000000 0  d=0.0807 tau=0.0000 rms=141 30ms
+W 49 CHECK 3e021ceb 00000000 0  d=0.1271 tau=0.0000 rms=141 30ms
+W 50 CHECK 3bce7bbd 00000000 0  d=0.0063 tau=0.0000 rms=128 30ms
+W 51 CHECK 3db01352 00000000 0  d=0.0860 tau=0.0000 rms=122 30ms
+W 52 CHECK 3d68cea0 00000000 0  d=0.0568 tau=0.0000 rms=124 30ms
+W 53 CHECK 3d7414d7 00000000 0  d=0.0596 tau=0.0000 rms=124 30ms
+W 54 CHECK 3dc6ca47 00000000 0  d=0.0971 tau=0.0000 rms=125 30ms
+W 55 CHECK 3d28226a 00000000 0  d=0.0410 tau=0.0000 rms=135 30ms
+W 56 CHECK 3dde5551 00000000 0  d=0.1086 tau=0.0000 rms=145 30ms
+W 57 CHECK 3d9a4a13 00000000 0  d=0.0753 tau=0.0000 rms=127 30ms
+W 58 CHECK 3dbd5f4e 00000000 0  d=0.0925 tau=0.0000 rms=131 30ms
+W 59 CHECK 3da0aac6 3ea22f9f 0  d=0.0785 tau=0.3168 rms=134 30ms
+Learned. Threshold tau=0.316770. Watching.
+W 60 WATCH 3e1b7a4a 3ea22f9f 0  d=0.1518 tau=0.3168 rms=109 30ms
+W 61 WATCH 3e0b281e 3ea22f9f 0  d=0.1359 tau=0.3168 rms=119 30ms
+W 62 WATCH 3d68cea0 3ea22f9f 0  d=0.0568 tau=0.3168 rms=127 30ms
+W 63 WATCH 3da52ee1 3ea22f9f 0  d=0.0807 tau=0.3168 rms=128 30ms
+W 64 WATCH 3da52ee1 3ea22f9f 0  d=0.0807 tau=0.3168 rms=138 30ms
+W 65 WATCH 3e28f39c 3ea22f9f 0  d=0.1650 tau=0.3168 rms=119 30ms
+W 66 WATCH 3d68cea0 3ea22f9f 0  d=0.0568 tau=0.3168 rms=125 30ms
+W 67 WATCH 3bce7bbd 3ea22f9f 0  d=0.0063 tau=0.3168 rms=124 30ms
+W 68 WATCH 3d28226a 3ea22f9f 0  d=0.0410 tau=0.3168 rms=125 30ms
+W 69 WATCH 3bce7bbd 3ea22f9f 0  d=0.0063 tau=0.3168 rms=134 30ms
+W 70 WATCH 3e970061 3ea22f9f 0  d=0.2949 tau=0.3168 rms=133 30ms
+W 71 WATCH 3e8b49d2 3ea22f9f 0  d=0.2720 tau=0.3168 rms=125 30ms
+W 72 WATCH 3eae6525 3ea22f9f 0  d=0.3406 tau=0.3168 rms=124 30ms
+W 73 WATCH 3ebe8330 3ea22f9f 0  d=0.3721 tau=0.3168 rms=126 30ms
+W 74 WATCH 3e9a427e 3ea22f9f 0  d=0.3013 tau=0.3168 rms=120 30ms
+W 75 WATCH 3e6f166d 3ea22f9f 0  d=0.2335 tau=0.3168 rms=124 30ms
+W 76 WATCH 3dd49455 3ea22f9f 0  d=0.1038 tau=0.3168 rms=121 30ms
+W 77 WATCH 3e1238c1 3ea22f9f 0  d=0.1428 tau=0.3168 rms=124 30ms
+W 78 WATCH 3eb1c80f 3ea22f9f 0  d=0.3472 tau=0.3168 rms=110 30ms
+W 79 WATCH 3e843c0a 3ea22f9f 0  d=0.2583 tau=0.3168 rms=128 30ms
+W 80 WATCH 3e6f166d 3ea22f9f 0  d=0.2335 tau=0.3168 rms=109 30ms
+W 81 WATCH 3e8b49d2 3ea22f9f 0  d=0.2720 tau=0.3168 rms=118 30ms
+W 82 WATCH 3e867ae8 3ea22f9f 0  d=0.2627 tau=0.3168 rms=103 30ms
+W 83 WATCH 3e867ae8 3ea22f9f 0  d=0.2627 tau=0.3168 rms=154 30ms
+W 84 WATCH 3e8b49d2 3ea22f9f 0  d=0.2720 tau=0.3168 rms=137 30ms
+W 85 WATCH 3e37d0a2 3ea22f9f 0  d=0.1795 tau=0.3168 rms=111 30ms
+W 86 WATCH 3df8a818 3ea22f9f 0  d=0.1214 tau=0.3168 rms=112 30ms
+W 87 WATCH 3e28f39c 3ea22f9f 0  d=0.1650 tau=0.3168 rms=121 30ms
+W 88 WATCH 3e9a427e 3ea22f9f 0  d=0.3013 tau=0.3168 rms=106 30ms
+W 89 WATCH 3ea60ab8 3ea22f9f 0  d=0.3243 tau=0.3168 rms=118 30ms
+W 90 WATCH 3dc6ca47 3ea22f9f 0  d=0.0971 tau=0.3168 rms=108 30ms
+W 91 WATCH 3e681b2a 3ea22f9f 0  d=0.2267 tau=0.3168 rms=106 30ms
+W 92 WATCH 3e1dbefb 3ea22f9f 0  d=0.1540 tau=0.3168 rms=118 30ms
+W 93 WATCH 3e867ae8 3ea22f9f 0  d=0.2627 tau=0.3168 rms=102 30ms
+W 94 WATCH 3e583f7f 3ea22f9f 0  d=0.2112 tau=0.3168 rms=105 30ms
+W 95 WATCH 3e4148ab 3ea22f9f 0  d=0.1888 tau=0.3168 rms=105 30ms
+W 96 WATCH 3e28f39c 3ea22f9f 0  d=0.1650 tau=0.3168 rms=115 30ms
+W 97 WATCH 3e4e1bf4 3ea22f9f 0  d=0.2013 tau=0.3168 rms=105 30ms
+W 98 WATCH 3e4e1bf4 3ea22f9f 0  d=0.2013 tau=0.3168 rms=115 30ms
+W 99 WATCH 3e020a2f 3ea22f9f 0  d=0.1270 tau=0.3168 rms=120 30ms
+W 100 WATCH 3e28f39c 3ea22f9f 0  d=0.1650 tau=0.3168 rms=114 30ms
+W 101 WATCH 3e28f39c 3ea22f9f 0  d=0.1650 tau=0.3168 rms=109 30ms
+W 102 WATCH 3e583f7f 3ea22f9f 0  d=0.2112 tau=0.3168 rms=109 30ms
+W 103 WATCH 3e583f7f 3ea22f9f 0  d=0.2112 tau=0.3168 rms=113 30ms
+W 104 WATCH 3e4e1bf4 3ea22f9f 0  d=0.2013 tau=0.3168 rms=112 30ms
+W 105 WATCH 3e48201e 3ea22f9f 0  d=0.1954 tau=0.3168 rms=118 30ms
+W 106 WATCH 3e28f39c 3ea22f9f 0  d=0.1650 tau=0.3168 rms=115 30ms
+W 107 WATCH 3de6323e 3ea22f9f 0  d=0.1124 tau=0.3168 rms=112 30ms
+W 108 WATCH 3d86cfda 3ea22f9f 0  d=0.0658 tau=0.3168 rms=114 30ms
+W 109 WATCH 3d06607b 3ea22f9f 0  d=0.0328 tau=0.3168 rms=124 30ms
+W 110 WATCH 3ea965ed 3ea22f9f 0  d=0.3309 tau=0.3168 rms=99 30ms
+W 111 WATCH 3e479f5b 3ea22f9f 0  d=0.1949 tau=0.3168 rms=104 30ms
+W 112 WATCH 3e50961f 3ea22f9f 0  d=0.2037 tau=0.3168 rms=118 30ms
+W 113 WATCH 3d720835 3ea22f9f 0  d=0.0591 tau=0.3168 rms=123 30ms
+W 114 WATCH 3d8bbd68 3ea22f9f 0  d=0.0682 tau=0.3168 rms=117 30ms
+W 115 WATCH 3dc6ca47 3ea22f9f 0  d=0.0971 tau=0.3168 rms=118 30ms
+W 116 WATCH 3dd49455 3ea22f9f 0  d=0.1038 tau=0.3168 rms=109 30ms
+W 117 WATCH 3d8bbd68 3ea22f9f 0  d=0.0682 tau=0.3168 rms=113 30ms
+W 118 WATCH 3dc6ca47 3ea22f9f 0  d=0.0971 tau=0.3168 rms=115 30ms
+W 119 WATCH 3d7414d7 3ea22f9f 0  d=0.0596 tau=0.3168 rms=107 30ms
+W 120 WATCH 3d28226a 3ea22f9f 0  d=0.0410 tau=0.3168 rms=144 30ms
+W 121 WATCH 3da52ee1 3ea22f9f 0  d=0.0807 tau=0.3168 rms=144 30ms
+W 122 WATCH 3e355281 3ea22f9f 0  d=0.1771 tau=0.3168 rms=170 30ms
+W 123 WATCH 3cee986d 3ea22f9f 0  d=0.0291 tau=0.3168 rms=132 30ms
+W 124 WATCH 3bce7bbd 3ea22f9f 0  d=0.0063 tau=0.3168 rms=128 30ms
+W 125 WATCH 3cd45d8c 3ea22f9f 0  d=0.0259 tau=0.3168 rms=125 30ms
+W 126 WATCH 3d143970 3ea22f9f 0  d=0.0362 tau=0.3168 rms=125 30ms
+W 127 WATCH 3df0e782 3ea22f9f 0  d=0.1176 tau=0.3168 rms=130 30ms
+W 128 WATCH 3cee986d 3ea22f9f 0  d=0.0291 tau=0.3168 rms=129 30ms
+W 129 WATCH 3cd45d8c 3ea22f9f 0  d=0.0259 tau=0.3168 rms=132 30ms
+W 130 WATCH 3e309bed 3ea22f9f 0  d=0.1725 tau=0.3168 rms=126 30ms
+W 131 WATCH 3d12c67a 3ea22f9f 0  d=0.0358 tau=0.3168 rms=120 30ms
+W 132 WATCH 3e4abf48 3ea22f9f 0  d=0.1980 tau=0.3168 rms=128 30ms
+W 133 WATCH 3d8bbd68 3ea22f9f 0  d=0.0682 tau=0.3168 rms=131 30ms
+W 134 WATCH 3e1238c1 3ea22f9f 0  d=0.1428 tau=0.3168 rms=141 30ms
+W 135 WATCH 3e04a958 3ea22f9f 0  d=0.1296 tau=0.3168 rms=132 30ms
+W 136 WATCH 3e1dbefb 3ea22f9f 0  d=0.1540 tau=0.3168 rms=126 30ms
+W 137 WATCH 3dd49455 3ea22f9f 0  d=0.1038 tau=0.3168 rms=132 30ms
+W 138 WATCH 3d0274b0 3ea22f9f 0  d=0.0318 tau=0.3168 rms=138 30ms
+W 139 WATCH 3db54893 3ea22f9f 0  d=0.0885 tau=0.3168 rms=137 30ms
+W 140 WATCH 3e867ae8 3ea22f9f 0  d=0.2627 tau=0.3168 rms=119 30ms
+W 141 WATCH 3ea32375 3ea22f9f 0  d=0.3186 tau=0.3168 rms=115 30ms
+W 142 WATCH 3e9dd6d9 3ea22f9f 0  d=0.3083 tau=0.3168 rms=120 30ms
+W 143 WATCH 3e8b49d2 3ea22f9f 0  d=0.2720 tau=0.3168 rms=116 30ms
+W 144 WATCH 3eb6926c 3ea22f9f 0  d=0.3566 tau=0.3168 rms=114 30ms
+W 145 WATCH 3e87c131 3ea22f9f 0  d=0.2651 tau=0.3168 rms=120 30ms
+W 146 WATCH 3e9f32c4 3ea22f9f 0  d=0.3109 tau=0.3168 rms=113 30ms
+W 147 WATCH 3e867ae8 3ea22f9f 0  d=0.2627 tau=0.3168 rms=122 30ms
+W 148 WATCH 3e6f166d 3ea22f9f 0  d=0.2335 tau=0.3168 rms=123 30ms
+W 149 WATCH 3e838aa4 3ea22f9f 0  d=0.2569 tau=0.3168 rms=121 30ms
+W 150 WATCH 3d7414d7 3ea22f9f 0  d=0.0596 tau=0.3168 rms=120 30ms
+W 151 WATCH 3dc6ca47 3ea22f9f 0  d=0.0971 tau=0.3168 rms=124 30ms
+W 152 WATCH 3d38afc1 3ea22f9f 0  d=0.0451 tau=0.3168 rms=117 30ms
+W 153 WATCH 3e020a2f 3ea22f9f 0  d=0.1270 tau=0.3168 rms=122 30ms
+W 154 WATCH 3cd45d8c 3ea22f9f 0  d=0.0259 tau=0.3168 rms=126 30ms
+W 155 WATCH 3e50961f 3ea22f9f 0  d=0.2037 tau=0.3168 rms=118 30ms
+W 156 WATCH 3d87c250 3ea22f9f 0  d=0.0663 tau=0.3168 rms=129 30ms
+W 157 WATCH 3cc71d6c 3ea22f9f 0  d=0.0243 tau=0.3168 rms=121 30ms
+W 158 WATCH 3dbd5f4e 3ea22f9f 0  d=0.0925 tau=0.3168 rms=114 30ms
+W 159 WATCH 3dd49455 3ea22f9f 0  d=0.1038 tau=0.3168 rms=115 30ms
+W 160 WATCH 3f7a2c08 3ea22f9f 0  d=0.9772 tau=0.3168 rms=480 30ms
+W 161 WATCH 3f8f99ee 3ea22f9f 0  d=1.1219 tau=0.3168 rms=553 30ms
+W 162 WATCH 3f65b6f6 3ea22f9f 1  d=0.8973 tau=0.3168 rms=308 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 163 WATCH 3f757be8 3ea22f9f 1  d=0.9589 tau=0.3168 rms=545 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 164 WATCH 3f82aaef 3ea22f9f 1  d=1.0208 tau=0.3168 rms=442 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 165 WATCH 3f36fb13 3ea22f9f 1  d=0.7148 tau=0.3168 rms=253 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 166 WATCH 3f739301 3ea22f9f 1  d=0.9515 tau=0.3168 rms=457 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 167 WATCH 3f6f1374 3ea22f9f 1  d=0.9339 tau=0.3168 rms=337 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 168 WATCH 3f42ca6d 3ea22f9f 1  d=0.7609 tau=0.3168 rms=359 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 169 WATCH 3f8cd702 3ea22f9f 1  d=1.1003 tau=0.3168 rms=437 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 170 WATCH 3f842ba7 3ea22f9f 1  d=1.0326 tau=0.3168 rms=451 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 171 WATCH 3f93898c 3ea22f9f 1  d=1.1526 tau=0.3168 rms=508 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 172 WATCH 3f44bcd5 3ea22f9f 1  d=0.7685 tau=0.3168 rms=266 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 173 WATCH 3f8a2123 3ea22f9f 1  d=1.0791 tau=0.3168 rms=578 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 174 WATCH 3f6f1374 3ea22f9f 1  d=0.9339 tau=0.3168 rms=312 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 175 WATCH 3f6f1374 3ea22f9f 1  d=0.9339 tau=0.3168 rms=443 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 176 WATCH 3f920878 3ea22f9f 1  d=1.1409 tau=0.3168 rms=509 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 177 WATCH 3f6f1374 3ea22f9f 1  d=0.9339 tau=0.3168 rms=302 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 178 WATCH 3f94e110 3ea22f9f 1  d=1.1631 tau=0.3168 rms=579 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 179 WATCH 3f7e52e9 3ea22f9f 1  d=0.9935 tau=0.3168 rms=374 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 180 WATCH 3f2b326b 3ea22f9f 1  d=0.6687 tau=0.3168 rms=296 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 181 WATCH 3f739301 3ea22f9f 1  d=0.9515 tau=0.3168 rms=432 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 182 WATCH 3f0bf55b 3ea22f9f 1  d=0.5467 tau=0.3168 rms=241 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 183 WATCH 3f7c57f1 3ea22f9f 1  d=0.9857 tau=0.3168 rms=382 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 184 WATCH 3f7e52e9 3ea22f9f 1  d=0.9935 tau=0.3168 rms=429 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 185 WATCH 3f890e78 3ea22f9f 1  d=1.0708 tau=0.3168 rms=485 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 186 WATCH 3f6f1374 3ea22f9f 1  d=0.9339 tau=0.3168 rms=368 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 187 WATCH 3f81a245 3ea22f9f 1  d=1.0128 tau=0.3168 rms=448 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 188 WATCH 3f5951e3 3ea22f9f 1  d=0.8489 tau=0.3168 rms=345 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 189 WATCH 3f06625d 3ea22f9f 1  d=0.5249 tau=0.3168 rms=345 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 190 WATCH 3f8537be 3ea22f9f 1  d=1.0408 tau=0.3168 rms=512 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 191 WATCH 3f4e2294 3ea22f9f 1  d=0.8052 tau=0.3168 rms=318 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 192 WATCH 3f842ba7 3ea22f9f 1  d=1.0326 tau=0.3168 rms=432 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 193 WATCH 3f82aaef 3ea22f9f 1  d=1.0208 tau=0.3168 rms=418 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 194 WATCH 3f26c1c1 3ea22f9f 1  d=0.6514 tau=0.3168 rms=261 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 195 WATCH 3f8f3ba1 3ea22f9f 1  d=1.1190 tau=0.3168 rms=694 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 196 WATCH 3f5585fb 3ea22f9f 1  d=0.8341 tau=0.3168 rms=343 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 197 WATCH 3ee13d5e 3ea22f9f 1  d=0.4399 tau=0.3168 rms=186 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 198 WATCH 3f739301 3ea22f9f 1  d=0.9515 tau=0.3168 rms=382 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 199 WATCH 3f7626a9 3ea22f9f 1  d=0.9615 tau=0.3168 rms=351 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 200 WATCH 3f87791e 3ea22f9f 1  d=1.0584 tau=0.3168 rms=469 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 201 WATCH 3f7a2c08 3ea22f9f 1  d=0.9772 tau=0.3168 rms=420 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 202 WATCH 3f8f3ba1 3ea22f9f 1  d=1.1190 tau=0.3168 rms=559 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 203 WATCH 3f7e52e9 3ea22f9f 1  d=0.9935 tau=0.3168 rms=378 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 204 WATCH 3ee9ce8e 3ea22f9f 1  d=0.4567 tau=0.3168 rms=219 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 205 WATCH 3f798469 3ea22f9f 1  d=0.9747 tau=0.3168 rms=497 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 206 WATCH 3f0201d3 3ea22f9f 1  d=0.5078 tau=0.3168 rms=268 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 207 WATCH 3f8cd702 3ea22f9f 1  d=1.1003 tau=0.3168 rms=491 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 208 WATCH 3f7e52e9 3ea22f9f 1  d=0.9935 tau=0.3168 rms=458 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 209 WATCH 3f866964 3ea22f9f 1  d=1.0501 tau=0.3168 rms=468 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 210 WATCH 3f81a245 3ea22f9f 1  d=1.0128 tau=0.3168 rms=412 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 211 WATCH 3f275b6f 3ea22f9f 1  d=0.6537 tau=0.3168 rms=235 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 212 WATCH 3f679596 3ea22f9f 1  d=0.9046 tau=0.3168 rms=374 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 213 WATCH 3f1c614c 3ea22f9f 1  d=0.6109 tau=0.3168 rms=316 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 214 WATCH 3f87d3f0 3ea22f9f 1  d=1.0612 tau=0.3168 rms=525 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 215 WATCH 3f83d337 3ea22f9f 1  d=1.0299 tau=0.3168 rms=456 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 216 WATCH 3f87d3f0 3ea22f9f 1  d=1.0612 tau=0.3168 rms=428 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 217 WATCH 3f87d3f0 3ea22f9f 1  d=1.0612 tau=0.3168 rms=458 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 218 WATCH 3f30ba13 3ea22f9f 1  d=0.6903 tau=0.3168 rms=255 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 219 WATCH 3f5624bf 3ea22f9f 1  d=0.8365 tau=0.3168 rms=337 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 220 WATCH 3ef8c0e0 3ea22f9f 1  d=0.4858 tau=0.3168 rms=238 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 221 WATCH 3f8537be 3ea22f9f 1  d=1.0408 tau=0.3168 rms=426 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 222 WATCH 3f9bd95e 3ea22f9f 1  d=1.2176 tau=0.3168 rms=644 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 223 WATCH 3f94e110 3ea22f9f 1  d=1.1631 tau=0.3168 rms=511 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 224 WATCH 3f842ba7 3ea22f9f 1  d=1.0326 tau=0.3168 rms=432 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 225 WATCH 3f698a99 3ea22f9f 1  d=0.9123 tau=0.3168 rms=379 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 226 WATCH 3f2b326b 3ea22f9f 1  d=0.6687 tau=0.3168 rms=271 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 227 WATCH 3f17ca0b 3ea22f9f 1  d=0.5929 tau=0.3168 rms=243 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 228 WATCH 3f81a245 3ea22f9f 1  d=1.0128 tau=0.3168 rms=449 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 229 WATCH 3f7e52e9 3ea22f9f 1  d=0.9935 tau=0.3168 rms=413 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 230 WATCH 3f9d0573 3ea22f9f 1  d=1.2267 tau=0.3168 rms=640 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 231 WATCH 3f8cd702 3ea22f9f 1  d=1.1003 tau=0.3168 rms=447 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 232 WATCH 3f3ab8c0 3ea22f9f 1  d=0.7294 tau=0.3168 rms=305 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 233 WATCH 3f4c249c 3ea22f9f 1  d=0.7974 tau=0.3168 rms=431 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 234 WATCH 3ee5fab0 3ea22f9f 1  d=0.4492 tau=0.3168 rms=236 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 235 WATCH 3f06625d 3ea22f9f 1  d=0.5249 tau=0.3168 rms=343 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 236 WATCH 3f81a245 3ea22f9f 1  d=1.0128 tau=0.3168 rms=541 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 237 WATCH 3f9d0573 3ea22f9f 1  d=1.2267 tau=0.3168 rms=710 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 238 WATCH 3f8bc198 3ea22f9f 1  d=1.0918 tau=0.3168 rms=450 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 239 WATCH 3f6f1374 3ea22f9f 1  d=0.9339 tau=0.3168 rms=350 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 240 WATCH 3f7a2c08 3ea22f9f 1  d=0.9772 tau=0.3168 rms=404 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 241 WATCH 3f1d63b2 3ea22f9f 1  d=0.6148 tau=0.3168 rms=258 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 242 WATCH 3f353ab6 3ea22f9f 1  d=0.7079 tau=0.3168 rms=273 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 243 WATCH 3f920878 3ea22f9f 1  d=1.1409 tau=0.3168 rms=567 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 244 WATCH 3f8bc198 3ea22f9f 1  d=1.0918 tau=0.3168 rms=556 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 245 WATCH 3f9a4f8f 3ea22f9f 1  d=1.2056 tau=0.3168 rms=565 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 246 WATCH 3f757be8 3ea22f9f 1  d=0.9589 tau=0.3168 rms=434 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 247 WATCH 3f5f8612 3ea22f9f 1  d=0.8731 tau=0.3168 rms=303 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 248 WATCH 3f8537be 3ea22f9f 1  d=1.0408 tau=0.3168 rms=632 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 249 WATCH 3f0b0bb6 3ea22f9f 1  d=0.5431 tau=0.3168 rms=216 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 250 WATCH 3f739301 3ea22f9f 1  d=0.9515 tau=0.3168 rms=386 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 251 WATCH 3f8f99ee 3ea22f9f 1  d=1.1219 tau=0.3168 rms=584 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 252 WATCH 3f9e6e29 3ea22f9f 1  d=1.2377 tau=0.3168 rms=672 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 253 WATCH 3f8a2123 3ea22f9f 1  d=1.0791 tau=0.3168 rms=475 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 254 WATCH 3f51c36a 3ea22f9f 1  d=0.8194 tau=0.3168 rms=315 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 255 WATCH 3f70f2cd 3ea22f9f 1  d=0.9412 tau=0.3168 rms=475 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 256 WATCH 3f30ba13 3ea22f9f 1  d=0.6903 tau=0.3168 rms=273 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 257 WATCH 3f2bd666 3ea22f9f 1  d=0.6712 tau=0.3168 rms=243 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 258 WATCH 3f87d3f0 3ea22f9f 1  d=1.0612 tau=0.3168 rms=558 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 259 WATCH 3f81a245 3ea22f9f 1  d=1.0128 tau=0.3168 rms=455 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 260 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 261 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 262 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 263 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 264 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 265 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 266 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 267 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 268 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 269 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 270 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 271 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 272 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 273 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 274 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 275 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 276 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 277 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 278 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 279 OFF bf800000 3ea22f9f -1  d=-1.0000 tau=0.3168 rms=0 30ms
+W 280 WATCH 3d720835 3ea22f9f 0  d=0.0591 tau=0.3168 rms=140 30ms
+W 281 WATCH 3e43f41d 3ea22f9f 0  d=0.1914 tau=0.3168 rms=135 30ms
+W 282 WATCH 3e30a3b3 3ea22f9f 0  d=0.1725 tau=0.3168 rms=125 30ms
+W 283 WATCH 3d18ad15 3ea22f9f 0  d=0.0373 tau=0.3168 rms=155 30ms
+W 284 WATCH 3e1238c1 3ea22f9f 0  d=0.1428 tau=0.3168 rms=163 30ms
+W 285 WATCH 3e50961f 3ea22f9f 0  d=0.2037 tau=0.3168 rms=131 30ms
+W 286 WATCH 3e6f166d 3ea22f9f 0  d=0.2335 tau=0.3168 rms=127 30ms
+W 287 WATCH 3e15964a 3ea22f9f 0  d=0.1461 tau=0.3168 rms=141 30ms
+W 288 WATCH 3e87c131 3ea22f9f 0  d=0.2651 tau=0.3168 rms=137 30ms
+W 289 WATCH 3d28226a 3ea22f9f 0  d=0.0410 tau=0.3168 rms=147 30ms
+W 290 WATCH 3d28226a 3ea22f9f 0  d=0.0410 tau=0.3168 rms=116 30ms
+W 291 WATCH 3cd45d8c 3ea22f9f 0  d=0.0259 tau=0.3168 rms=119 30ms
+W 292 WATCH 3e4bbef2 3ea22f9f 0  d=0.1990 tau=0.3168 rms=122 30ms
+W 293 WATCH 3d81f0c7 3ea22f9f 0  d=0.0634 tau=0.3168 rms=125 30ms
+W 294 WATCH 3da52ee1 3ea22f9f 0  d=0.0807 tau=0.3168 rms=121 30ms
+W 295 WATCH 3d28226a 3ea22f9f 0  d=0.0410 tau=0.3168 rms=121 30ms
+W 296 WATCH 3c06be56 3ea22f9f 0  d=0.0082 tau=0.3168 rms=122 30ms
+W 297 WATCH 3cef981f 3ea22f9f 0  d=0.0292 tau=0.3168 rms=115 30ms
+W 298 WATCH 3c7af68a 3ea22f9f 0  d=0.0153 tau=0.3168 rms=116 30ms
+[script] t=299.600s Gpio(0, false)
+[script] t=299.800s Gpio(0, true)
+W 299 WATCH 3cef5481 3ea22f9f 0  d=0.0292 tau=0.3168 rms=108 30ms
+Learning: keep the machine running normally for the next 60 s.
+W 300 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=127 30ms
+W 301 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=130 30ms
+W 302 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=139 30ms
+W 303 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=126 30ms
+W 304 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=125 30ms
+W 305 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=129 30ms
+W 306 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=123 30ms
+W 307 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=120 30ms
+W 308 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=130 30ms
+W 309 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=130 30ms
+W 310 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=123 30ms
+W 311 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=126 30ms
+W 312 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=119 30ms
+W 313 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=137 30ms
+W 314 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=119 30ms
+W 315 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=125 30ms
+W 316 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=128 30ms
+W 317 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=128 30ms
+W 318 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=117 30ms
+W 319 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=121 30ms
+W 320 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=128 30ms
+W 321 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=134 30ms
+W 322 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=133 30ms
+W 323 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=129 30ms
+W 324 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=182 30ms
+W 325 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=161 30ms
+W 326 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=141 30ms
+W 327 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=145 30ms
+W 328 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=137 30ms
+W 329 LEARN bf800000 00000000 0  d=-1.0000 tau=0.0000 rms=133 30ms
+W 330 CHECK 3d2e5815 00000000 0  d=0.0426 tau=0.0000 rms=130 30ms
+W 331 CHECK 3cccef50 00000000 0  d=0.0250 tau=0.0000 rms=122 30ms
+W 332 CHECK 3dea70f5 00000000 0  d=0.1145 tau=0.0000 rms=132 30ms
+W 333 CHECK 3d60c61b 00000000 0  d=0.0549 tau=0.0000 rms=131 30ms
+W 334 CHECK 3c98750e 00000000 0  d=0.0186 tau=0.0000 rms=131 30ms
+W 335 CHECK 3d5875a6 00000000 0  d=0.0528 tau=0.0000 rms=123 30ms
+W 336 CHECK 3c98750e 00000000 0  d=0.0186 tau=0.0000 rms=127 30ms
+W 337 CHECK 3dbed37f 00000000 0  d=0.0932 tau=0.0000 rms=124 30ms
+W 338 CHECK 3c98750e 00000000 0  d=0.0186 tau=0.0000 rms=126 30ms
+W 339 CHECK 3defca2d 00000000 0  d=0.1171 tau=0.0000 rms=128 30ms
+W 340 CHECK 3db99cda 00000000 0  d=0.0906 tau=0.0000 rms=113 30ms
+W 341 CHECK 3e1baddd 00000000 0  d=0.1520 tau=0.0000 rms=111 30ms
+W 342 CHECK 3dd93d36 00000000 0  d=0.1061 tau=0.0000 rms=116 30ms
+W 343 CHECK 3e3443a6 00000000 0  d=0.1760 tau=0.0000 rms=121 30ms
+W 344 CHECK 3da2b7b2 00000000 0  d=0.0795 tau=0.0000 rms=117 30ms
+W 345 CHECK 3e846532 00000000 0  d=0.2586 tau=0.0000 rms=115 30ms
+W 346 CHECK 3cccef50 00000000 0  d=0.0250 tau=0.0000 rms=121 30ms
+W 347 CHECK 3df9edb2 00000000 0  d=0.1220 tau=0.0000 rms=109 30ms
+W 348 CHECK 3db99cda 00000000 0  d=0.0906 tau=0.0000 rms=120 30ms
+W 349 CHECK 3e1baddd 00000000 0  d=0.1520 tau=0.0000 rms=116 30ms
+W 350 CHECK 3e251ce7 00000000 0  d=0.1612 tau=0.0000 rms=113 30ms
+W 351 CHECK 3de9d8b6 00000000 0  d=0.1142 tau=0.0000 rms=105 30ms
+W 352 CHECK 3cbec86f 00000000 0  d=0.0233 tau=0.0000 rms=111 30ms
+W 353 CHECK 3e434513 00000000 0  d=0.1907 tau=0.0000 rms=106 30ms
+W 354 CHECK 3daf502f 00000000 0  d=0.0856 tau=0.0000 rms=108 30ms
+W 355 CHECK 3de9d8b6 00000000 0  d=0.1142 tau=0.0000 rms=109 30ms
+W 356 CHECK 3db99cda 00000000 0  d=0.0906 tau=0.0000 rms=109 30ms
+W 357 CHECK 3e434513 00000000 0  d=0.1907 tau=0.0000 rms=107 30ms
+W 358 CHECK 3e109d62 00000000 0  d=0.1412 tau=0.0000 rms=105 30ms
+W 359 CHECK 3ce7daad 3ec697cb 0  d=0.0283 tau=0.3879 rms=113 30ms
+Learned. Threshold tau=0.387877. Watching.
+W 360 WATCH 3edcff08 3ec697cb 0  d=0.4316 tau=0.3879 rms=104 30ms
+W 361 WATCH 3efc5405 3ec697cb 0  d=0.4928 tau=0.3879 rms=103 30ms
+W 362 WATCH 3eca499f 3ec697cb 1  d=0.3951 tau=0.3879 rms=104 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 363 WATCH 3effc989 3ec697cb 1  d=0.4996 tau=0.3879 rms=99 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 364 WATCH 3f0b8a45 3ec697cb 1  d=0.5451 tau=0.3879 rms=103 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 365 WATCH 3f103328 3ec697cb 1  d=0.5633 tau=0.3879 rms=97 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 366 WATCH 3ee50f0f 3ec697cb 1  d=0.4474 tau=0.3879 rms=108 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 367 WATCH 3ebb3cbe 3ec697cb 0  d=0.3657 tau=0.3879 rms=107 30ms
+W 368 WATCH 3e902ffb 3ec697cb 0  d=0.2816 tau=0.3879 rms=106 30ms
+W 369 WATCH 3ed5e5bd 3ec697cb 0  d=0.4178 tau=0.3879 rms=99 30ms
+W 370 WATCH 3f8bd649 3ec697cb 0  d=1.0925 tau=0.3879 rms=433 30ms
+W 371 WATCH 3f80df04 3ec697cb 1  d=1.0068 tau=0.3879 rms=417 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 372 WATCH 3f80df04 3ec697cb 1  d=1.0068 tau=0.3879 rms=389 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 373 WATCH 3f83576e 3ec697cb 1  d=1.0261 tau=0.3879 rms=421 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 374 WATCH 3f8bd649 3ec697cb 1  d=1.0925 tau=0.3879 rms=437 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 375 WATCH 3f8e8b10 3ec697cb 1  d=1.1136 tau=0.3879 rms=537 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 376 WATCH 3f8bd649 3ec697cb 1  d=1.0925 tau=0.3879 rms=478 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 377 WATCH 3f78eab1 3ec697cb 1  d=0.9723 tau=0.3879 rms=401 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 378 WATCH 3f72785e 3ec697cb 1  d=0.9471 tau=0.3879 rms=377 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 379 WATCH 3f94dcee 3ec697cb 1  d=1.1630 tau=0.3879 rms=516 30ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 380 OFF bf800000 3ec697cb -1  d=-1.0000 tau=0.3879 rms=0 30ms
+W 381 OFF bf800000 3ec697cb -1  d=-1.0000 tau=0.3879 rms=0 30ms
+W 382 OFF bf800000 3ec697cb -1  d=-1.0000 tau=0.3879 rms=0 30ms
+W 383 OFF bf800000 3ec697cb -1  d=-1.0000 tau=0.3879 rms=0 30ms
+
+[irq] per core, cpu-int: count (peripheral sources mapped to it)
+  core0 int3      51457  sources [79]
+  core0 int5     384984  sources [57]
+  core1 int0      47576  sources [80]
+  core1 int1     384983  sources [58]
+  core1 int3        385  sources [40]
+  core1 int4          1  sources [16]
+  core1 int5      25665  sources [66]
+

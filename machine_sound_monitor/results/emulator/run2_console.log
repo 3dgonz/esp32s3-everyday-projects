@@ -1,0 +1,77 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0xf (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+
+Machine sound monitor (arXiv:2611.15465, 3DGo build)
+Saved profile loaded, tau=0.387877. Press BOOT to learn again.
+W 0 WATCH 3cccef50 3ec697cb 0  d=0.0250 tau=0.3879 rms=137 31ms
+W 1 WATCH 3d3649d0 3ec697cb 0  d=0.0445 tau=0.3879 rms=132 31ms
+W 2 WATCH 3e1baddd 3ec697cb 0  d=0.1520 tau=0.3879 rms=125 31ms
+W 3 WATCH 3cccef50 3ec697cb 0  d=0.0250 tau=0.3879 rms=131 31ms
+W 4 WATCH 3dee3069 3ec697cb 0  d=0.1163 tau=0.3879 rms=126 31ms
+W 5 WATCH 3ca14c05 3ec697cb 0  d=0.0197 tau=0.3879 rms=134 31ms
+W 6 WATCH 3da2b7b2 3ec697cb 0  d=0.0795 tau=0.3879 rms=126 31ms
+W 7 WATCH 3d60c61b 3ec697cb 0  d=0.0549 tau=0.3879 rms=155 31ms
+W 8 WATCH 3d4bd921 3ec697cb 0  d=0.0498 tau=0.3879 rms=127 31ms
+W 9 WATCH 3dee3069 3ec697cb 0  d=0.1163 tau=0.3879 rms=129 31ms
+W 10 WATCH 3e2ab51b 3ec697cb 0  d=0.1667 tau=0.3879 rms=127 31ms
+W 11 WATCH 3e05a61e 3ec697cb 0  d=0.1305 tau=0.3879 rms=133 31ms
+W 12 WATCH 3d5e5d9c 3ec697cb 0  d=0.0543 tau=0.3879 rms=131 31ms
+W 13 WATCH 3dee3069 3ec697cb 0  d=0.1163 tau=0.3879 rms=126 31ms
+W 14 WATCH 3ca14c05 3ec697cb 0  d=0.0197 tau=0.3879 rms=127 31ms
+W 15 WATCH 3d904add 3ec697cb 0  d=0.0705 tau=0.3879 rms=128 31ms
+W 16 WATCH 3da0e79a 3ec697cb 0  d=0.0786 tau=0.3879 rms=129 31ms
+W 17 WATCH 3d25e6f8 3ec697cb 0  d=0.0405 tau=0.3879 rms=127 31ms
+W 18 WATCH 3d01bc4b 3ec697cb 0  d=0.0317 tau=0.3879 rms=133 31ms
+W 19 WATCH 3d9b13da 3ec697cb 0  d=0.0757 tau=0.3879 rms=140 31ms
+W 20 WATCH 3f09c5a7 3ec697cb 0  d=0.5382 tau=0.3879 rms=193 31ms
+W 21 WATCH 3f006aa8 3ec697cb 0  d=0.5016 tau=0.3879 rms=177 31ms
+W 22 WATCH 3f006aa8 3ec697cb 1  d=0.5016 tau=0.3879 rms=190 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 23 WATCH 3f253add 3ec697cb 1  d=0.6454 tau=0.3879 rms=206 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 24 WATCH 3eecd434 3ec697cb 1  d=0.4626 tau=0.3879 rms=187 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 25 WATCH 3f195174 3ec697cb 1  d=0.5989 tau=0.3879 rms=195 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 26 WATCH 3f0bbf31 3ec697cb 1  d=0.5459 tau=0.3879 rms=195 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 27 WATCH 3ef5f8fb 3ec697cb 1  d=0.4804 tau=0.3879 rms=178 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 28 WATCH 3eaaf1d5 3ec697cb 0  d=0.3339 tau=0.3879 rms=174 31ms
+W 29 WATCH 3f178239 3ec697cb 0  d=0.5918 tau=0.3879 rms=226 31ms
+W 30 WATCH 3f341f20 3ec697cb 0  d=0.7036 tau=0.3879 rms=376 31ms
+W 31 WATCH 3f09c5a7 3ec697cb 1  d=0.5382 tau=0.3879 rms=246 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 32 WATCH 3f13cd79 3ec697cb 1  d=0.5774 tau=0.3879 rms=376 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 33 WATCH 3f8d1471 3ec697cb 1  d=1.1022 tau=0.3879 rms=558 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 34 WATCH 3f881bbd 3ec697cb 1  d=1.0633 tau=0.3879 rms=495 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 35 WATCH 3f8e8b10 3ec697cb 1  d=1.1136 tau=0.3879 rms=528 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 36 WATCH 3f3ba530 3ec697cb 1  d=0.7330 tau=0.3879 rms=283 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 37 WATCH 3f72785e 3ec697cb 1  d=0.9471 tau=0.3879 rms=419 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 38 WATCH 3f09c5a7 3ec697cb 1  d=0.5382 tau=0.3879 rms=249 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 39 WATCH 3f54159e 3ec697cb 1  d=0.8285 tau=0.3879 rms=411 31ms
+ALARM: the machine has sounded unusual for 3 s in a row.
+W 40 OFF bf800000 3ec697cb -1  d=-1.0000 tau=0.3879 rms=0 31ms
+
+[irq] per core, cpu-int: count (peripheral sources mapped to it)
+  core0 int3       5638  sources [79]
+  core0 int5      41984  sources [57]
+  core1 int0       5350  sources [80]
+  core1 int1      41984  sources [58]
+  core1 int3         42  sources [40]
+  core1 int5       2798  sources [66]
+

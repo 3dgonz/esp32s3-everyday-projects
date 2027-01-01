@@ -1,0 +1,132 @@
+[
+ {
+  "file": "id_00/normal/00000154.wav",
+  "label": 0,
+  "role": "commission"
+ },
+ {
+  "file": "id_00/normal/00000294.wav",
+  "label": 0,
+  "role": "commission"
+ },
+ {
+  "file": "id_00/normal/00000179.wav",
+  "label": 0,
+  "role": "commission"
+ },
+ {
+  "file": "id_00/normal/00000131.wav",
+  "label": 0,
+  "role": "check"
+ },
+ {
+  "file": "id_00/normal/00000116.wav",
+  "label": 0,
+  "role": "check"
+ },
+ {
+  "file": "id_00/normal/00000893.wav",
+  "label": 0,
+  "role": "check"
+ },
+ {
+  "file": "id_00/normal/00000514.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000730.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000377.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000379.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000310.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000241.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000829.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000873.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000714.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/normal/00000454.wav",
+  "label": 0,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000000.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000001.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000002.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000003.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000004.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000005.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000006.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000007.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000008.wav",
+  "label": 1,
+  "role": "test"
+ },
+ {
+  "file": "id_00/abnormal/00000009.wav",
+  "label": 1,
+  "role": "test"
+ }
+]
