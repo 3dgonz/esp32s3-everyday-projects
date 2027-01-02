@@ -28,3 +28,4 @@ flash_model_update/host/__pycache__/
 flash_model_update/emulator/__pycache__/
 machine_sound_monitor/host/msm_host
 machine_sound_monitor/host/__pycache__/
+retro_clock/host/out/
